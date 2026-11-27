@@ -52,11 +52,11 @@
 <tr>
 <td>B22-I-05</td>
 <td>1/2</td>
-<td>DPSK与相干/差分检测</td>
-<td>10§10.6</td>
-<td>待独立编写</td>
-<td>编码与检测层次</td>
-<td>固定相位模糊与随机逐符号相位</td>
+<td>DPSK差分与相干条件</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-I-05">完整解析</a></td>
+<td>F；差分仍需频率与时钟一致</td>
+<td>固定公共相位和逐符号随机相位</td>
 </tr>
 <tr>
 <td>B22-I-06</td>
@@ -79,11 +79,11 @@
 <tr>
 <td>B22-I-08</td>
 <td>1/2</td>
-<td>MSK边界相位</td>
-<td>10§10.5/10.7；12§12.3</td>
-<td>待独立编写</td>
-<td>奇偶时隙和参考相位</td>
-<td>更改初相/码字</td>
+<td>MSK全局相位截距与边界定义</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-I-08">完整解析</a></td>
+<td>课堂全局phi/初相0口径T，边界Theta奇偶不同；官方评分未知</td>
+<td>更改初相和局部时间表示</td>
 </tr>
 <tr>
 <td>B22-I-09</td>
@@ -97,11 +97,11 @@
 <tr>
 <td>B22-I-10</td>
 <td>1/2</td>
-<td>MSK与QPSK效率</td>
-<td>10§10.12</td>
-<td>待独立编写</td>
-<td>同带宽口径与同误码率</td>
-<td>主瓣带宽与占用带宽</td>
+<td>MSK与QPSK带宽口径</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-I-10">完整解析</a></td>
+<td>F；矩形QPSK主瓣与MSK主瓣/带外不同</td>
+<td>固定码率和99%能量带宽</td>
 </tr>
 <tr>
 <td>B22-II-01</td>
@@ -142,20 +142,20 @@
 <tr>
 <td>B22-II-05</td>
 <td>3/4</td>
-<td>01001011的A方式QPSK波形</td>
-<td>10§10.7；12§12.3</td>
-<td>待独立编写</td>
-<td>A方式映射、串并起点、sin载波</td>
-<td>B方式或不同初相</td>
+<td>本班A型QPSK原序列波形</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-II-05">完整解析</a></td>
+<td>01001011=01/00/10/11；正弦64kHz；Ts31.25us</td>
+<td>B型映射/余弦参考</td>
 </tr>
 <tr>
 <td>B22-II-06</td>
 <td>3/4</td>
-<td>128kHz载频MSK频率与相位路径</td>
-<td>10；12§12.3</td>
-<td>待独立编写</td>
-<td>总射频相位与基带相位</td>
-<td>不同码字/相位初值</td>
+<td>MSK连续相位路径</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-II-06">完整解析</a></td>
+<td>1高0低；144/112kHz；相位连续</td>
+<td>更换初相、起始符号</td>
 </tr>
 <tr>
 <td>B22-III-01</td>
@@ -169,20 +169,20 @@
 <tr>
 <td>B22-III-02</td>
 <td>4/未单列；大题12</td>
-<td>16QAM调制原理框图</td>
-<td>10§10.2/10.9</td>
-<td>待独立编写</td>
-<td>4bit组、I/Q两路四电平</td>
-<td>星座映射与归一化</td>
+<td>16QAM框图与前级接口</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-III-02">完整解析</a></td>
+<td>四二元位/符号接两个4PAM；前级三电平接口未明，官方评分未知</td>
+<td>完整49QPR与普通16QAM区分</td>
 </tr>
 <tr>
 <td>B22-III-03</td>
 <td>4/未单列；大题12</td>
-<td>9600bit/s、600–4200Hz滚降与效率</td>
-<td>07§7.4；10§10.9</td>
-<td>待独立编写</td>
-<td>射频全带宽与低通单边带宽</td>
-<td>反求最高位率</td>
+<td>16QAM滚降与实际PSD</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-III-03">完整解析</a></td>
+<td>按独立RC带通图得Rs2400/alpha0.5；保留前级IV谱零点则不一致，官方评分未知</td>
+<td>改变载频/开销/前级滤波</td>
 </tr>
 <tr>
 <td>B22-IV-01</td>
@@ -232,38 +232,38 @@
 <tr>
 <td>B22-VI-01</td>
 <td>7/未单列；大题12</td>
-<td>8PSK最近邻距离与半径</td>
-<td>10§10.8</td>
-<td>待独立编写</td>
-<td>最小距离A与半径</td>
-<td>不同M/固定功率</td>
+<td>双环8QAM及8PSK半径</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-VI-01">完整解析</a></td>
+<td>统一最小距离A；内外点及角度按原图</td>
+<td>坐标缩放</td>
 </tr>
 <tr>
 <td>B22-VI-02</td>
 <td>7/未单列；大题12</td>
-<td>双环8QAM内外半径</td>
-<td>12§12.6</td>
-<td>待独立编写</td>
-<td>图形邻点约束</td>
-<td>旋转两环或换点型</td>
+<td>双环平均功率</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-VI-02">完整解析</a></td>
+<td>能量坐标/电压IQ分两口径，不混1/2</td>
+<td>非等概星座平均</td>
 </tr>
 <tr>
 <td>B22-VI-03</td>
 <td>7/未单列；大题12</td>
-<td>两星座平均功率</td>
-<td>10§10.2；12§12.6</td>
-<td>待独立编写</td>
-<td>等概、坐标为能量或电压</td>
-<td>不等概率/不同负载</td>
+<td>同最小距离功率比</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-VI-03">完整解析</a></td>
+<td>PSK/QAM=1.44301644，1.5927128dB</td>
+<td>同功率比较最小距离</td>
 </tr>
 <tr>
 <td>B22-VI-04</td>
 <td>7/未单列；大题12</td>
-<td>同最小距离比较星座</td>
-<td>12§12.6</td>
-<td>待独立编写</td>
-<td>功率效率不等于所有条件全面最优</td>
-<td>同功率比较距离</td>
+<td>双环优化与Gray限制</td>
+<td>10.18逐问，先修10.2–17</td>
+<td><a href="10.html#exam-B22-VI-04">完整解析</a></td>
+<td>三角约束定半径；最近邻含奇圈，不能全Gray</td>
+<td>峰值和误码比较条件</td>
 </tr>
 <tr>
 <td>B22-VII-01</td>
@@ -294,5 +294,5 @@
 </tr>
 </tbody>
 </table></div>
-<p>已完成解析入口：<a href="01.html#unit-01-12">B22-I-01，第01章例1-11B</a>。<a href="03.html#exam-B22-I-04">B22-I-04，第03章输出噪声与能量</a>。新增第05章完整解析：<a href="05.html#exam-B22-I-02">I-2</a>、<a href="05.html#exam-B22-II-01">II-1</a>、<a href="05.html#exam-B22-II-02">II-2</a>、<a href="05.html#exam-B22-IV-01">IV-1</a>、<a href="05.html#exam-B22-IV-02">IV-2</a>。新增第06章<a href="06.html#exam-B22-I-09">I-9</a>、<a href="06.html#exam-B22-II-03">II-3</a>。新增第07章<a href="07.html#exam-B22-I-03">I-3</a>、<a href="07.html#exam-B22-II-04">II-4</a>、<a href="07.html#exam-B22-III-01">III-1</a>。新增第08章<a href="08.html#exam-B22-VII-01">VII-1</a>、<a href="08.html#exam-B22-VII-02">VII-2</a>、<a href="08.html#exam-B22-VII-03">VII-3</a>。新增第09章<a href="09.html#exam-B22-I-06">I-6</a>。累计16/31有完整解析，其中I-3官方评分口径未取得、已给双口径分析；其余15小题仍待完整编写与教学反查。</p>
+<p>已完成解析入口：<a href="01.html#unit-01-12">B22-I-01，第01章例1-11B</a>。<a href="03.html#exam-B22-I-04">B22-I-04，第03章输出噪声与能量</a>。新增第05章完整解析：<a href="05.html#exam-B22-I-02">I-2</a>、<a href="05.html#exam-B22-II-01">II-1</a>、<a href="05.html#exam-B22-II-02">II-2</a>、<a href="05.html#exam-B22-IV-01">IV-1</a>、<a href="05.html#exam-B22-IV-02">IV-2</a>。新增第06章<a href="06.html#exam-B22-I-09">I-9</a>、<a href="06.html#exam-B22-II-03">II-3</a>。新增第07章<a href="07.html#exam-B22-I-03">I-3</a>、<a href="07.html#exam-B22-II-04">II-4</a>、<a href="07.html#exam-B22-III-01">III-1</a>。新增第08章<a href="08.html#exam-B22-VII-01">VII-1</a>、<a href="08.html#exam-B22-VII-02">VII-2</a>、<a href="08.html#exam-B22-VII-03">VII-3</a>。新增第09章<a href="09.html#exam-B22-I-06">I-6</a>。新增第10章11问：<a href="10.html#exam-B22-I-05">I-05</a>、<a href="10.html#exam-B22-I-08">I-08</a>、<a href="10.html#exam-B22-I-10">I-10</a>、<a href="10.html#exam-B22-II-05">II-05</a>、<a href="10.html#exam-B22-II-06">II-06</a>、<a href="10.html#exam-B22-III-02">III-02</a>、<a href="10.html#exam-B22-III-03">III-03</a>、<a href="10.html#exam-B22-VI-01">VI-01</a>、<a href="10.html#exam-B22-VI-02">VI-02</a>、<a href="10.html#exam-B22-VI-03">VI-03</a>、<a href="10.html#exam-B22-VI-04">VI-04</a>。累计27/31有完整分析；I-3/I-8/III-2/III-3官方评分口径未取得，已说明课堂约定和题干接口缺口，不冒充官方答案。其余4问I-7、V-1/2/3继续第11章。</p>
 </article><footer class="page-footer">通信原理自学教材 · EST3306-02 · 刘静<br>先跟随推导，再独立作答；练习解析按题号单独查阅。<a href="sources.html">查看资料依据</a></footer></main></div></div><dialog id="search-dialog" aria-labelledby="search-title"><div class="search-heading"><h2 id="search-title">搜索全书</h2><button class="button" id="search-close" aria-label="关闭搜索">关闭 · Esc</button></div><label class="sr-only" for="search-input">输入关键词或题号</label><input id="search-input" type="search" autocomplete="off" placeholder="试试：匹配滤波、HDB3、08-03"><p id="search-status" aria-live="polite">搜索正文、例题和独立解析。</p><div id="search-results"></div></dialog></body></html>
