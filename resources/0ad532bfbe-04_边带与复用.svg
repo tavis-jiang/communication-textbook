@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="t d"><title id="t">边带选择与频分复用</title><desc id="d">上图比较DSB、USB和LSB在载频两侧的区间，下图分配三路3千赫消息与1千赫保护带。</desc>
+<style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#173b47;font-size:18px}.title{font-size:25px;font-weight:650}.small{font-size:16px}.axis{stroke:#71858b;stroke-width:1.5}.grid{stroke:#dce6e8;stroke-width:1}.blue{fill:#d5ebef;stroke:#246b80;stroke-width:2}.green{fill:#dceee4;stroke:#287451;stroke-width:2}</style>
+<rect width="960" height="600" fill="#fff"/>
+<text x="38" y="43" class="title">边带选择与频分复用</text>
+<text x="38" y="77" class="small">只画正频通带；负频共轭仍然存在，不重复计入射频带宽。</text>
+<text x="45" y="152">DSB</text>
+<line x1="220" y1="165" x2="860" y2="165" class="axis"/>
+<rect x="300" y="125" width="480" height="40" rx="3" class="blue"/>
+<text x="45" y="232">USB</text>
+<line x1="220" y1="245" x2="860" y2="245" class="axis"/>
+<rect x="540" y="205" width="240" height="40" rx="3" class="green"/>
+<text x="45" y="312">LSB</text>
+<line x1="220" y1="325" x2="860" y2="325" class="axis"/>
+<rect x="300" y="285" width="240" height="40" rx="3" class="blue"/>
+<line x1="300" y1="105" x2="300" y2="335" stroke="#91a4a8" stroke-dasharray="4 5"/>
+<text x="300" y="365" text-anchor="middle">f_c − B</text>
+<line x1="540" y1="105" x2="540" y2="335" stroke="#91a4a8" stroke-dasharray="4 5"/>
+<text x="540" y="365" text-anchor="middle">f_c</text>
+<line x1="780" y1="105" x2="780" y2="335" stroke="#91a4a8" stroke-dasharray="4 5"/>
+<text x="780" y="365" text-anchor="middle">f_c + B</text>
+<text x="38" y="420">三路 USB：每路 3 kHz，内部保护带 1 kHz</text>
+<line x1="100" y1="510" x2="880" y2="510" class="axis"/>
+<rect x="130" y="460" width="180" height="50" rx="4" class="green"/>
+<text x="220" y="492" text-anchor="middle">第1路</text>
+<text x="130" y="540" text-anchor="middle">20</text>
+<text x="310" y="540" text-anchor="middle">23</text>
+<rect x="370" y="460" width="180" height="50" rx="4" class="green"/>
+<text x="460" y="492" text-anchor="middle">第2路</text>
+<text x="370" y="540" text-anchor="middle">24</text>
+<text x="550" y="540" text-anchor="middle">27</text>
+<rect x="610" y="460" width="180" height="50" rx="4" class="green"/>
+<text x="700" y="492" text-anchor="middle">第3路</text>
+<text x="610" y="540" text-anchor="middle">28</text>
+<text x="790" y="540" text-anchor="middle">31</text>
+<text x="835" y="540">kHz</text>
+<text x="480" y="580" text-anchor="middle">载频 20、24、28 kHz；总跨度 31 − 20 = 11 kHz</text>
+</svg>
