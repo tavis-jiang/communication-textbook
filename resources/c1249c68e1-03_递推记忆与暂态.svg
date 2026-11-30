@@ -1,0 +1,4255 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="425.99952pt" height="994.79952pt" viewBox="0 0 425.99952 994.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T01:45:12.237166</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 994.79952
+L 425.99952 994.79952
+L 425.99952 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 68.039609 282.724004
+L 406.28952 282.724004
+L 406.28952 31.583625
+L 68.039609 31.583625
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 78.609919 282.724004
+L 78.609919 31.583625
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m9152cf2177" d="M 0 0
+L 0 3.5
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9152cf2177" x="78.609919" y="282.724004" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 0 -->
+      <g transform="translate(73.605075 302.828496) scale(0.18 -0.18)">
+       <defs>
+        <path id="ArialUnicodeMS-13" d="M 1778 4603
+Q 3272 4603 3272 2259
+Q 3272 1075 2886 498
+Q 2500 -78 1778 -78
+Q 288 -78 288 2259
+Q 288 3444 673 4023
+Q 1059 4603 1778 4603
+z
+M 1778 384
+Q 2231 384 2462 823
+Q 2694 1263 2694 2259
+Q 2694 2953 2592 3351
+Q 2491 3750 2286 3945
+Q 2081 4141 1772 4141
+Q 1319 4141 1091 3694
+Q 863 3247 863 2259
+Q 863 1575 966 1175
+Q 1069 775 1272 579
+Q 1475 384 1778 384
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#ArialUnicodeMS-13"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 131.461468 282.724004
+L 131.461468 31.583625
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m9152cf2177" x="131.461468" y="282.724004" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 1 -->
+      <g transform="translate(126.456624 302.828496) scale(0.18 -0.18)">
+       <defs>
+        <path id="ArialUnicodeMS-14" d="M 2400 0
+L 1838 0
+L 1838 3584
+Q 1416 3184 709 2906
+L 709 3450
+Q 1681 3916 2034 4603
+L 2400 4603
+L 2400 0
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#ArialUnicodeMS-14"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 184.313016 282.724004
+L 184.313016 31.583625
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m9152cf2177" x="184.313016" y="282.724004" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- 2 -->
+      <g transform="translate(179.308172 302.828496) scale(0.18 -0.18)">
+       <defs>
+        <path id="ArialUnicodeMS-15" d="M 3231 0
+L 197 0
+Q 197 388 467 784
+Q 738 1181 1478 1778
+Q 1931 2141 2287 2539
+Q 2644 2938 2644 3341
+Q 2644 3688 2398 3914
+Q 2153 4141 1778 4141
+Q 1400 4141 1144 3908
+Q 888 3675 884 3213
+L 306 3278
+Q 359 3922 764 4262
+Q 1169 4603 1791 4603
+Q 2466 4603 2842 4229
+Q 3219 3856 3219 3328
+Q 3219 2888 2901 2436
+Q 2584 1984 1638 1228
+Q 1141 831 978 544
+L 3231 544
+L 3231 0
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#ArialUnicodeMS-15"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 237.164565 282.724004
+L 237.164565 31.583625
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m9152cf2177" x="237.164565" y="282.724004" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- 3 -->
+      <g transform="translate(232.159721 302.828496) scale(0.18 -0.18)">
+       <defs>
+        <path id="ArialUnicodeMS-16" d="M 2425 2478
+Q 2850 2397 3067 2067
+Q 3284 1738 3284 1350
+Q 3284 725 2829 323
+Q 2375 -78 1741 -78
+Q 1134 -78 740 275
+Q 347 628 281 1209
+L 844 1288
+Q 928 834 1151 609
+Q 1375 384 1741 384
+Q 2134 384 2407 661
+Q 2681 938 2681 1338
+Q 2681 1722 2432 1975
+Q 2184 2228 1784 2228
+Q 1622 2228 1388 2169
+L 1453 2663
+Q 1678 2663 1809 2684
+Q 1941 2706 2103 2790
+Q 2266 2875 2372 3033
+Q 2478 3191 2478 3425
+Q 2478 3766 2251 3953
+Q 2025 4141 1728 4141
+Q 1388 4141 1173 3925
+Q 959 3709 903 3309
+L 341 3413
+Q 450 4009 823 4306
+Q 1197 4603 1716 4603
+Q 2288 4603 2670 4258
+Q 3053 3913 3053 3413
+Q 3053 2772 2425 2491
+L 2425 2478
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#ArialUnicodeMS-16"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 290.016113 282.724004
+L 290.016113 31.583625
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m9152cf2177" x="290.016113" y="282.724004" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- 4 -->
+      <g transform="translate(285.011269 302.828496) scale(0.18 -0.18)">
+       <defs>
+        <path id="ArialUnicodeMS-17" d="M 3263 1094
+L 2644 1094
+L 2644 0
+L 2081 0
+L 2081 1094
+L 97 1094
+L 97 1613
+L 2181 4581
+L 2644 4581
+L 2644 1613
+L 3263 1613
+L 3263 1094
+z
+M 2081 1613
+L 2081 3681
+L 2069 3681
+L 647 1613
+L 2081 1613
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#ArialUnicodeMS-17"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 342.867662 282.724004
+L 342.867662 31.583625
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m9152cf2177" x="342.867662" y="282.724004" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 5 -->
+      <g transform="translate(337.862818 302.828496) scale(0.18 -0.18)">
+       <defs>
+        <path id="ArialUnicodeMS-18" d="M 1013 2753
+Q 1431 3041 1881 3041
+Q 2453 3041 2878 2636
+Q 3303 2231 3303 1556
+Q 3303 875 2872 398
+Q 2441 -78 1741 -78
+Q 1169 -78 750 245
+Q 331 569 269 1203
+L 856 1247
+Q 928 813 1162 598
+Q 1397 384 1741 384
+Q 2169 384 2434 707
+Q 2700 1031 2700 1503
+Q 2700 1984 2428 2262
+Q 2156 2541 1728 2541
+Q 1188 2541 897 2100
+L 366 2163
+L 813 4519
+L 3084 4519
+L 3084 3975
+L 1259 3975
+L 1013 2753
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#ArialUnicodeMS-18"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 395.71921 282.724004
+L 395.71921 31.583625
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m9152cf2177" x="395.71921" y="282.724004" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 6 -->
+      <g transform="translate(390.714367 302.828496) scale(0.18 -0.18)">
+       <defs>
+        <path id="ArialUnicodeMS-19" d="M 838 2363
+Q 1225 2969 1941 2969
+Q 2503 2969 2897 2553
+Q 3291 2138 3291 1491
+Q 3291 838 2898 380
+Q 2506 -78 1856 -78
+Q 1197 -78 733 409
+Q 269 897 269 2144
+Q 269 3369 689 3986
+Q 1109 4603 1906 4603
+Q 2422 4603 2778 4315
+Q 3134 4028 3213 3463
+L 2650 3413
+Q 2497 4141 1875 4141
+Q 1444 4141 1134 3712
+Q 825 3284 825 2363
+L 838 2363
+z
+M 1844 384
+Q 2231 384 2472 696
+Q 2713 1009 2713 1453
+Q 2713 1897 2472 2187
+Q 2231 2478 1825 2478
+Q 1453 2478 1184 2204
+Q 916 1931 916 1484
+Q 916 1028 1180 706
+Q 1444 384 1844 384
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#ArialUnicodeMS-19"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_8">
+     <!-- 旧输入年龄 r / 样本 -->
+     <g transform="translate(161.166596 325.840293) scale(0.18 -0.18)">
+      <defs>
+       <path id="ArialUnicodeMS-3876" d="M 5503 -331
+L 5044 -331
+L 5044 134
+L 2875 134
+L 2875 -331
+L 2381 -331
+L 2381 4978
+L 5503 4978
+L 5503 -331
+z
+M 5044 2853
+L 5044 4513
+L 2869 4513
+L 2869 2853
+L 5044 2853
+z
+M 5044 622
+L 5044 2388
+L 2869 2388
+L 2869 622
+L 5044 622
+z
+M 1394 -331
+L 897 -331
+L 897 4978
+L 1394 4978
+L 1394 -331
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-6222" d="M 6034 3622
+L 5734 3231
+Q 5253 3397 4972 3653
+L 4972 3463
+L 3200 3463
+L 3200 3669
+Q 2906 3388 2522 3150
+L 2113 3463
+Q 3375 4216 3897 5416
+L 4300 5228
+L 4244 5019
+Q 5022 3975 6034 3622
+z
+M 4678 3903
+Q 4353 4194 4044 4641
+Q 3897 4381 3444 3903
+L 4678 3903
+z
+M 2572 3828
+L 1453 3828
+Q 1316 3275 1050 2719
+L 1491 2719
+L 1491 3463
+L 1953 3463
+L 1953 2719
+L 2484 2719
+L 2484 2278
+L 1953 2278
+L 1953 1581
+L 2509 1766
+L 2509 1306
+L 1953 1119
+L 1953 -469
+L 1491 -469
+L 1491 959
+L 581 672
+L 391 1113
+Q 1081 1275 1491 1428
+L 1491 2278
+L 544 2278
+L 544 2713
+Q 931 3572 978 3828
+L 416 3828
+L 416 4269
+L 1075 4269
+Q 1100 4344 1197 5241
+L 1656 5106
+Q 1644 4834 1550 4269
+L 2572 4269
+L 2572 3828
+z
+M 5522 -13
+Q 5522 -422 5081 -422
+L 4709 -422
+L 4556 38
+L 4966 13
+Q 5063 13 5063 122
+L 5063 3188
+L 5522 3188
+L 5522 -13
+z
+M 4197 78
+Q 4197 -306 3809 -306
+L 3506 -306
+L 3341 109
+L 3634 78
+Q 3738 78 3738 159
+L 3738 781
+L 3156 781
+L 3156 -447
+L 2694 -447
+L 2694 3047
+L 4197 3047
+L 4197 78
+z
+M 3738 2175
+L 3738 2606
+L 3156 2606
+L 3156 2175
+L 3738 2175
+z
+M 3738 1222
+L 3738 1734
+L 3156 1734
+L 3156 1222
+L 3738 1222
+z
+M 4844 544
+L 4403 544
+L 4403 2834
+L 4844 2834
+L 4844 544
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-23f4" d="M 5972 184
+L 5663 -238
+Q 3931 872 3406 2478
+Q 2675 722 844 -244
+L 544 178
+Q 1822 844 2483 1855
+Q 3144 2866 3144 3194
+L 3128 4453
+L 1991 4453
+L 1991 4922
+L 3609 4922
+L 3603 4575
+Q 3575 3106 4158 2050
+Q 4741 994 5972 184
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-3103" d="M 5869 1409
+L 3659 1409
+L 3659 -434
+L 3156 -434
+L 3156 1409
+L 659 1409
+L 659 1875
+L 1459 1875
+L 1459 3384
+L 3156 3384
+L 3156 4219
+L 1838 4219
+Q 1425 3363 953 2931
+L 550 3256
+Q 1381 3994 1734 5381
+L 2144 5184
+Q 2122 4997 2022 4684
+L 5606 4684
+L 5606 4219
+L 3659 4219
+L 3659 3384
+L 5294 3384
+L 5294 2919
+L 3659 2919
+L 3659 1875
+L 5869 1875
+L 5869 1409
+z
+M 3156 1875
+L 3156 2919
+L 1947 2919
+L 1947 1875
+L 3156 1875
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-7213" d="M 6059 3150
+L 5716 2778
+Q 4881 3463 4459 4244
+Q 4050 3206 3278 2747
+L 3053 2994
+L 294 2994
+L 294 3463
+L 763 3463
+L 763 4588
+L 1247 4588
+L 1247 3463
+L 1741 3463
+L 1741 5259
+L 2203 5259
+L 2203 4575
+L 3138 4575
+L 3138 4109
+L 2203 4109
+L 2203 3463
+L 3328 3463
+Q 4038 4047 4353 5288
+L 4756 5166
+L 4666 4800
+Q 5147 3806 6059 3150
+z
+M 5025 2853
+L 4697 2572
+Q 4438 2991 3969 3206
+L 4275 3506
+Q 4769 3244 5025 2853
+z
+M 3138 -294
+L 2650 -294
+L 2650 159
+L 603 -56
+L 603 2797
+L 1088 2797
+L 1088 1172
+Q 1613 1734 1722 2859
+L 2156 2784
+Q 2150 2563 2059 2106
+Q 2459 1750 2644 1434
+L 2650 1434
+L 2650 2778
+L 3138 2778
+L 3138 -294
+z
+M 2650 634
+L 2650 1178
+L 2425 953
+Q 2206 1347 1919 1600
+Q 1731 1044 1325 672
+L 1088 884
+L 1088 453
+L 2650 634
+z
+M 5556 2041
+Q 5556 1988 5306 1538
+Q 5056 1088 4744 691
+Q 5194 366 5478 -25
+L 5153 -366
+Q 4684 325 3366 934
+L 3647 1281
+Q 4013 1138 4341 947
+Q 4697 1328 5031 2022
+L 3284 2022
+L 3297 2491
+L 5556 2491
+L 5556 2041
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-3" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-55" d="M 2216 3213
+L 2022 2694
+Q 1813 2816 1613 2816
+Q 1297 2816 1134 2533
+Q 972 2250 972 1741
+L 972 0
+L 409 0
+L 409 3316
+L 922 3316
+L 922 2816
+L 934 2816
+Q 1203 3391 1638 3391
+Q 1925 3391 2216 3213
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-12" d="M 1778 4581
+L 453 -153
+L 0 -153
+L 1325 4581
+L 1778 4581
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-3ac6" d="M 2619 2009
+L 2156 1778
+Q 2047 2303 1722 2688
+L 1722 -391
+L 1234 -391
+L 1234 2497
+L 1228 2497
+Q 941 1550 459 1031
+L 109 1356
+Q 925 2313 1178 3634
+L 397 3634
+L 397 4103
+L 1234 4103
+L 1234 5319
+L 1722 5319
+L 1722 4103
+L 2309 4103
+L 2309 3634
+L 1722 3634
+L 1722 3066
+L 1906 3181
+Q 2403 2669 2619 2009
+z
+M 5913 1203
+L 4319 1203
+L 4319 -391
+L 3859 -391
+L 3859 1203
+L 2209 1203
+L 2209 1672
+L 3859 1672
+L 3859 2356
+L 2631 2356
+L 2631 2822
+L 3859 2822
+L 3859 3513
+L 2472 3513
+L 2472 3981
+L 3450 3981
+Q 3288 4406 2688 4991
+L 3047 5247
+Q 3613 4788 3916 4172
+L 3622 3988
+L 3622 3981
+L 4494 3981
+L 4494 3988
+L 4153 4166
+Q 4694 4578 4953 5269
+L 5356 5031
+Q 5078 4334 4678 3981
+L 5766 3981
+L 5766 3513
+L 4319 3513
+L 4319 2822
+L 5600 2822
+L 5600 2356
+L 4319 2356
+L 4319 1672
+L 5913 1672
+L 5913 1203
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-39bb" d="M 6113 1184
+L 5766 775
+Q 5031 1316 4457 1961
+Q 3884 2606 3444 3922
+L 3444 1613
+L 4678 1613
+L 4678 1147
+L 3444 1147
+L 3444 -428
+L 2956 -428
+L 2956 1147
+L 1728 1147
+L 1728 1613
+L 2950 1613
+L 2950 3872
+Q 2413 2063 659 744
+L 263 1125
+Q 1884 2178 2419 3822
+L 641 3822
+L 641 4288
+L 2956 4288
+L 2956 5294
+L 3444 5294
+L 3444 4288
+L 5728 4288
+L 5728 3822
+L 4019 3822
+Q 4450 2203 6113 1184
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ArialUnicodeMS-3876"/>
+      <use xlink:href="#ArialUnicodeMS-6222" transform="translate(100 0)"/>
+      <use xlink:href="#ArialUnicodeMS-23f4" transform="translate(200 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3103" transform="translate(300 0)"/>
+      <use xlink:href="#ArialUnicodeMS-7213" transform="translate(400 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(500 0)"/>
+      <use xlink:href="#ArialUnicodeMS-55" transform="translate(527.78125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(561.078125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-12" transform="translate(588.859375 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(616.640625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3ac6" transform="translate(644.421875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-39bb" transform="translate(744.421875 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 68.039609 259.893061
+L 406.28952 259.893061
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <defs>
+       <path id="m0e41070c38" d="M 0 0
+L -3.5 0
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="259.893061" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- -0.5 -->
+      <g transform="translate(30.026172 266.445307) scale(0.18 -0.18)">
+       <defs>
+        <path id="ArialUnicodeMS-10" d="M 1925 1375
+L 206 1375
+L 206 1941
+L 1925 1941
+L 1925 1375
+z
+" transform="scale(0.015625)"/>
+        <path id="ArialUnicodeMS-11" d="M 1209 0
+L 569 0
+L 569 641
+L 1209 641
+L 1209 0
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#ArialUnicodeMS-10"/>
+       <use xlink:href="#ArialUnicodeMS-13" transform="translate(33.296875 0)"/>
+       <use xlink:href="#ArialUnicodeMS-11" transform="translate(88.90625 0)"/>
+       <use xlink:href="#ArialUnicodeMS-18" transform="translate(116.6875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 68.039609 202.815702
+L 406.28952 202.815702
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="202.815702" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- 0.0 -->
+      <g transform="translate(36.019609 209.367948) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-13"/>
+       <use xlink:href="#ArialUnicodeMS-11" transform="translate(55.609375 0)"/>
+       <use xlink:href="#ArialUnicodeMS-13" transform="translate(83.390625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 68.039609 145.738343
+L 406.28952 145.738343
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="145.738343" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <!-- 0.5 -->
+      <g transform="translate(36.019609 152.290589) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-13"/>
+       <use xlink:href="#ArialUnicodeMS-11" transform="translate(55.609375 0)"/>
+       <use xlink:href="#ArialUnicodeMS-18" transform="translate(83.390625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_21">
+      <path d="M 68.039609 88.660984
+L 406.28952 88.660984
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="88.660984" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <!-- 1.0 -->
+      <g transform="translate(36.019609 95.21323) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-14"/>
+       <use xlink:href="#ArialUnicodeMS-11" transform="translate(55.609375 0)"/>
+       <use xlink:href="#ArialUnicodeMS-13" transform="translate(83.390625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_13">
+     <!-- 权重 aʳ -->
+     <g transform="translate(22.246875 184.470221) rotate(-90) scale(0.18 -0.18)">
+      <defs>
+       <path id="ArialUnicodeMS-39d2" d="M 2809 2144
+L 2381 1888
+Q 2144 2497 1825 2741
+L 1825 -347
+L 1338 -347
+L 1338 2363
+L 1331 2363
+Q 1100 1616 603 1147
+L 250 1447
+Q 984 2266 1313 3525
+L 531 3525
+L 531 3994
+L 1338 3994
+L 1338 5350
+L 1825 5350
+L 1825 3994
+L 2559 3994
+L 2559 3525
+L 1825 3525
+L 1813 2944
+L 2081 3128
+Q 2525 2781 2809 2144
+z
+M 6106 -31
+L 5741 -416
+Q 4719 231 4141 1094
+Q 3425 169 2425 -372
+L 2059 38
+Q 3206 606 3878 1522
+Q 3122 2838 2925 3878
+L 2853 4250
+L 2344 4250
+L 2344 4716
+L 5472 4716
+L 5472 4269
+Q 5097 2563 4428 1503
+Q 5109 491 6106 -31
+z
+M 4978 4250
+L 3322 4250
+Q 3575 2944 4166 1966
+Q 4700 2903 4978 4250
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-645c" d="M 6059 -219
+L 441 -219
+L 441 250
+L 3022 250
+L 3022 609
+L 1100 609
+L 1100 1075
+L 3022 1075
+L 3022 1381
+L 1269 1381
+L 1269 3513
+L 3022 3513
+L 3022 3822
+L 653 3822
+L 653 4288
+L 3009 4288
+L 3009 4550
+L 1106 4500
+L 825 4953
+Q 1153 4941 1534 4941
+Q 3866 4941 5247 5319
+L 5528 4916
+Q 4928 4763 3506 4594
+L 3506 4288
+L 5856 4288
+L 5856 3822
+L 3506 3822
+L 3506 3513
+L 5269 3513
+L 5269 1381
+L 3506 1381
+L 3506 1075
+L 5356 1075
+L 5356 609
+L 3506 609
+L 3506 250
+L 6059 250
+L 6059 -219
+z
+M 4781 2669
+L 4781 3047
+L 3506 3047
+L 3506 2669
+L 4781 2669
+z
+M 3022 2669
+L 3022 3047
+L 1753 3047
+L 1753 2669
+L 3022 2669
+z
+M 4781 1825
+L 4781 2228
+L 3506 2228
+L 3506 1825
+L 4781 1825
+z
+M 3022 1825
+L 3022 2228
+L 1753 2228
+L 1753 1825
+L 3022 1825
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-44" d="M 3303 0
+L 2713 0
+Q 2631 156 2597 409
+Q 2031 -78 1375 -78
+Q 850 -78 547 184
+Q 244 447 244 878
+Q 244 1291 536 1558
+Q 828 1825 1550 1913
+L 2075 1991
+Q 2369 2038 2559 2106
+Q 2559 2359 2543 2464
+Q 2528 2569 2451 2681
+Q 2375 2794 2206 2862
+Q 2038 2931 1753 2931
+Q 1391 2931 1180 2797
+Q 969 2663 891 2297
+L 341 2369
+Q 431 2878 806 3134
+Q 1181 3391 1838 3391
+Q 2434 3391 2714 3214
+Q 2994 3038 3058 2788
+Q 3122 2538 3122 2144
+L 3122 1388
+Q 3122 697 3148 461
+Q 3175 225 3303 0
+z
+M 2559 1459
+L 2559 1663
+Q 2119 1516 1481 1430
+Q 844 1344 844 891
+Q 844 663 1016 514
+Q 1188 366 1509 366
+Q 1925 366 2242 614
+Q 2559 863 2559 1459
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-232" d="M 1344 3872
+L 1228 3578
+Q 1113 3647 1013 3647
+Q 659 3647 659 3109
+L 659 2203
+L 319 2203
+L 319 3922
+L 653 3922
+L 653 3669
+Q 834 3963 1019 3963
+Q 1188 3963 1344 3872
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ArialUnicodeMS-39d2"/>
+      <use xlink:href="#ArialUnicodeMS-645c" transform="translate(100 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(200 0)"/>
+      <use xlink:href="#ArialUnicodeMS-44" transform="translate(227.78125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-232" transform="translate(283.390625 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <path d="M 78.609919 88.660984
+L 131.461468 145.738343
+L 184.313016 174.277022
+L 237.164565 188.546362
+L 290.016113 195.681032
+L 342.867662 199.248367
+L 395.71921 201.032034
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #4058a4; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="mf1470fc626" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
+z
+" style="stroke: #4058a4"/>
+    </defs>
+    <g clip-path="url(#pfb9901f7fe)">
+     <use xlink:href="#mf1470fc626" x="78.609919" y="88.660984" style="fill: #4058a4; stroke: #4058a4"/>
+     <use xlink:href="#mf1470fc626" x="131.461468" y="145.738343" style="fill: #4058a4; stroke: #4058a4"/>
+     <use xlink:href="#mf1470fc626" x="184.313016" y="174.277022" style="fill: #4058a4; stroke: #4058a4"/>
+     <use xlink:href="#mf1470fc626" x="237.164565" y="188.546362" style="fill: #4058a4; stroke: #4058a4"/>
+     <use xlink:href="#mf1470fc626" x="290.016113" y="195.681032" style="fill: #4058a4; stroke: #4058a4"/>
+     <use xlink:href="#mf1470fc626" x="342.867662" y="199.248367" style="fill: #4058a4; stroke: #4058a4"/>
+     <use xlink:href="#mf1470fc626" x="395.71921" y="201.032034" style="fill: #4058a4; stroke: #4058a4"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <path d="M 78.609919 88.660984
+L 131.461468 259.893061
+L 184.313016 174.277022
+L 237.164565 217.085041
+L 290.016113 195.681032
+L 342.867662 206.383037
+L 395.71921 201.032034
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #b4433d; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="mbf143efcae" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
+z
+" style="stroke: #b4433d"/>
+    </defs>
+    <g clip-path="url(#pfb9901f7fe)">
+     <use xlink:href="#mbf143efcae" x="78.609919" y="88.660984" style="fill: #b4433d; stroke: #b4433d"/>
+     <use xlink:href="#mbf143efcae" x="131.461468" y="259.893061" style="fill: #b4433d; stroke: #b4433d"/>
+     <use xlink:href="#mbf143efcae" x="184.313016" y="174.277022" style="fill: #b4433d; stroke: #b4433d"/>
+     <use xlink:href="#mbf143efcae" x="237.164565" y="217.085041" style="fill: #b4433d; stroke: #b4433d"/>
+     <use xlink:href="#mbf143efcae" x="290.016113" y="195.681032" style="fill: #b4433d; stroke: #b4433d"/>
+     <use xlink:href="#mbf143efcae" x="342.867662" y="206.383037" style="fill: #b4433d; stroke: #b4433d"/>
+     <use xlink:href="#mbf143efcae" x="395.71921" y="201.032034" style="fill: #b4433d; stroke: #b4433d"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 68.039609 202.815702
+L 406.28952 202.815702
+" clip-path="url(#pfb9901f7fe)" style="fill: none; stroke: #777777; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 68.039609 282.724004
+L 68.039609 31.583625
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 68.039609 282.724004
+L 406.28952 282.724004
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <!-- 旧噪声每多一拍，再乘一次a -->
+    <g transform="translate(101.558752 25.583625) scale(0.216 -0.216)">
+     <defs>
+      <path id="ArialUnicodeMS-28f9" d="M 5081 3669
+L 2631 3669
+L 2631 5069
+L 5081 5069
+L 5081 3669
+z
+M 4575 4134
+L 4575 4628
+L 3116 4628
+L 3116 4134
+L 4575 4134
+z
+M 1888 947
+L 1403 947
+L 1403 1300
+L 997 1300
+L 997 928
+L 513 928
+L 513 4609
+L 1888 4609
+L 1888 947
+z
+M 1403 1784
+L 1403 4141
+L 997 4141
+L 997 1784
+L 1403 1784
+z
+M 5594 2022
+L 3994 2022
+L 3994 3456
+L 5594 3456
+L 5594 2022
+z
+M 5106 2438
+L 5106 2988
+L 4447 2988
+L 4447 2438
+L 5106 2438
+z
+M 6106 306
+L 5784 -128
+Q 4472 363 4116 1131
+L 4116 -447
+L 3622 -447
+L 3622 1131
+Q 3184 294 1888 -178
+L 1544 256
+Q 2719 591 3144 1216
+L 1953 1216
+L 1953 1684
+L 3628 1684
+L 3628 1997
+L 2163 1997
+L 2163 3431
+L 3750 3431
+L 3750 1997
+L 4116 1997
+L 4116 1684
+L 5838 1684
+L 5838 1216
+L 4575 1216
+Q 5100 578 6106 306
+z
+M 3297 2438
+L 3297 2988
+L 2619 2988
+L 2619 2438
+L 3297 2438
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-2b7f" d="M 5931 4244
+L 3475 4244
+L 3475 3872
+L 5472 3872
+L 5472 3406
+L 997 3406
+L 997 3872
+L 2988 3872
+L 2988 4244
+L 513 4244
+L 513 4709
+L 2988 4709
+L 2988 5356
+L 3475 5356
+L 3475 4709
+L 5931 4709
+L 5931 4244
+z
+M 5344 1472
+L 1825 1472
+Q 1794 916 1486 400
+Q 1178 -116 647 -353
+L 300 13
+Q 763 238 1053 667
+Q 1344 1097 1344 1544
+L 1344 3138
+L 5344 3138
+L 5344 1472
+z
+M 4856 1941
+L 4856 2669
+L 3603 2669
+L 3603 1941
+L 4856 1941
+z
+M 3116 1941
+L 3116 2669
+L 1831 2669
+L 1831 1941
+L 3116 1941
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-3e5e" d="M 5838 4372
+L 1906 4372
+Q 1556 3769 825 3047
+L 428 3347
+Q 1447 4247 1838 5394
+L 2303 5241
+Q 2272 5134 2119 4838
+L 5838 4838
+L 5838 4372
+z
+M 6009 1941
+L 5228 1941
+L 5100 884
+L 5697 884
+L 5697 416
+L 5044 416
+Q 4956 -403 4203 -403
+Q 3819 -403 3309 -331
+L 3138 159
+Q 3741 44 4072 44
+Q 4506 44 4506 416
+L 1613 416
+L 1544 116
+L 1038 213
+Q 1172 644 1363 1941
+L 409 1941
+L 409 2413
+L 1434 2413
+Q 1497 2772 1600 3866
+L 5394 3866
+L 5281 2413
+L 6009 2413
+L 6009 1941
+z
+M 4850 3397
+L 2053 3397
+Q 1984 2681 1941 2413
+L 4775 2413
+Q 4850 3094 4850 3397
+z
+M 4166 2784
+L 3822 2431
+Q 3269 2881 2394 3016
+L 2725 3366
+Q 3719 3213 4166 2784
+z
+M 4716 1941
+L 2675 1941
+Q 3525 1750 4122 1234
+L 3781 903
+Q 3309 1316 2278 1594
+L 2547 1941
+L 1875 1941
+L 1691 884
+L 4594 884
+Q 4656 1278 4716 1941
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-2ba9" d="M 5831 2253
+Q 5831 2169 5545 1786
+Q 5259 1403 4934 1120
+Q 4609 838 4125 556
+Q 3641 275 2842 20
+Q 2044 -234 891 -434
+L 569 6
+Q 2425 319 3438 763
+Q 3250 1059 2731 1403
+L 3194 1663
+Q 3663 1334 3853 966
+Q 4875 1516 5241 2194
+L 3603 2194
+Q 2994 1644 1581 1044
+L 1209 1453
+Q 3113 2131 3938 3244
+Q 2553 2428 884 2094
+L 575 2522
+Q 1969 2838 2572 3097
+Q 2394 3341 1856 3634
+L 2303 3922
+Q 2700 3694 3022 3291
+Q 3731 3653 4294 4197
+L 2534 4197
+Q 1941 3794 1131 3488
+L 709 3884
+Q 2303 4356 3181 5434
+L 3628 5197
+Q 3503 5025 3163 4684
+L 4966 4684
+L 4966 4256
+Q 4559 3725 4063 3347
+L 4441 3144
+Q 4294 2894 4103 2681
+L 5831 2681
+L 5831 2253
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-208f" d="M 5734 2278
+L 775 2278
+L 775 2809
+L 5734 2809
+L 5734 2278
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-355c" d="M 5784 -384
+L 5281 -384
+L 5281 44
+L 3425 44
+L 3425 -384
+L 2919 -384
+L 2919 4319
+L 3816 4319
+Q 4169 4691 4359 5447
+L 4850 5269
+Q 4684 4734 4384 4313
+L 5784 4313
+L 5784 -384
+z
+M 5281 2472
+L 5281 3847
+L 3425 3847
+L 3425 2472
+L 5281 2472
+z
+M 5281 513
+L 5281 2003
+L 3425 2003
+L 3425 513
+L 5281 513
+z
+M 2772 2253
+L 2009 1959
+L 2009 166
+Q 1947 -409 1363 -409
+L 941 -409
+L 775 84
+L 1375 63
+Q 1503 103 1503 178
+L 1503 1747
+L 800 1484
+L 469 1869
+L 1503 2253
+L 1503 3591
+L 603 3591
+L 603 4056
+L 1503 4056
+L 1503 5300
+L 2009 5300
+L 2009 4056
+L 2719 4056
+L 2719 3591
+L 2009 3591
+L 2009 2463
+Q 2619 2691 2772 2772
+L 2772 2253
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-19e8" d="M 3541 0
+Q 3541 -397 3389 -606
+Q 3238 -816 3016 -903
+L 2863 -666
+Q 3213 -516 3216 0
+L 2900 0
+L 2900 641
+L 3541 641
+L 3541 0
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-241c" d="M 6106 1075
+L 5381 1075
+L 5381 275
+Q 5381 31 5248 -109
+Q 5116 -250 4891 -250
+L 4025 -250
+L 3878 238
+Q 4194 219 4722 219
+Q 4878 219 4878 384
+L 4878 1075
+L 1644 1075
+L 1644 -391
+L 1159 -391
+L 1159 1075
+L 428 1075
+L 428 1544
+L 1159 1544
+L 1159 4019
+L 3028 4019
+L 3028 4594
+L 666 4594
+L 666 5063
+L 5888 5063
+L 5888 4594
+L 3513 4594
+L 3513 4019
+L 5381 4019
+L 5381 1544
+L 6106 1544
+L 6106 1075
+z
+M 4878 2834
+L 4878 3553
+L 3513 3553
+L 3513 2834
+L 4878 2834
+z
+M 3028 2834
+L 3028 3553
+L 1644 3553
+L 1644 2834
+L 3028 2834
+z
+M 4878 1544
+L 4878 2369
+L 3513 2369
+L 3513 1544
+L 4878 1544
+z
+M 3028 1544
+L 3028 2369
+L 1644 2369
+L 1644 1544
+L 3028 1544
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-20e7" d="M 6100 384
+L 5797 -25
+Q 4147 494 3419 1550
+L 3419 -447
+L 2931 -447
+L 2931 1550
+Q 2166 559 628 -63
+L 319 325
+Q 1563 831 2363 1594
+L 1947 1594
+L 1947 1716
+L 775 1416
+L 556 1813
+Q 1016 1913 1947 2163
+L 1947 2478
+L 928 2478
+L 928 2944
+L 1947 2944
+L 1947 3334
+L 2431 3334
+L 2431 1656
+Q 2741 1966 2931 2241
+L 2931 3463
+L 588 3463
+L 588 3928
+L 2931 3928
+L 2931 4391
+Q 2056 4325 1125 4294
+L 872 4750
+Q 3481 4741 5119 5275
+L 5434 4934
+Q 4531 4588 3419 4453
+L 3419 3928
+L 5797 3928
+L 5797 3463
+L 3419 3463
+L 3419 2297
+Q 3722 1694 4455 1175
+Q 5188 656 6100 384
+z
+M 5784 2394
+L 5663 1906
+Q 5569 1544 5191 1544
+L 4441 1544
+Q 4222 1544 4080 1686
+Q 3938 1828 3938 2047
+L 3938 3334
+L 4422 3334
+L 4422 2816
+Q 5009 3072 5253 3231
+L 5516 2847
+Q 4988 2534 4422 2375
+L 4422 2138
+Q 4422 2009 4609 2009
+L 5038 2009
+Q 5216 2009 5247 2156
+L 5325 2503
+L 5784 2394
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-3db0" d="M 5759 4372
+Q 5653 3369 5281 2706
+L 4813 2881
+Q 5088 3478 5153 3903
+L 3169 3903
+Q 2906 3159 2381 2472
+L 1925 2731
+Q 2813 3800 3003 5259
+L 3494 5184
+Q 3444 4863 3316 4372
+L 5759 4372
+z
+M 1941 3847
+L 1528 3541
+Q 1138 4263 409 4697
+L 788 4984
+Q 1597 4534 1941 3847
+z
+M 6100 25
+L 5797 -397
+Q 4350 116 3803 1516
+Q 3500 447 1797 -422
+L 1459 -72
+Q 2197 300 2676 751
+Q 3156 1203 3348 1704
+Q 3541 2206 3572 3272
+L 4050 3163
+L 3988 2256
+Q 3988 2041 4461 1228
+Q 4934 416 6100 25
+z
+M 1894 2431
+Q 1541 669 716 -231
+L 313 84
+Q 1200 1106 1459 2650
+L 1894 2431
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#ArialUnicodeMS-3876"/>
+     <use xlink:href="#ArialUnicodeMS-28f9" transform="translate(100 0)"/>
+     <use xlink:href="#ArialUnicodeMS-2b7f" transform="translate(200 0)"/>
+     <use xlink:href="#ArialUnicodeMS-3e5e" transform="translate(300 0)"/>
+     <use xlink:href="#ArialUnicodeMS-2ba9" transform="translate(400 0)"/>
+     <use xlink:href="#ArialUnicodeMS-208f" transform="translate(500 0)"/>
+     <use xlink:href="#ArialUnicodeMS-355c" transform="translate(600 0)"/>
+     <use xlink:href="#ArialUnicodeMS-19e8" transform="translate(700 0)"/>
+     <use xlink:href="#ArialUnicodeMS-241c" transform="translate(800 0)"/>
+     <use xlink:href="#ArialUnicodeMS-20e7" transform="translate(900 0)"/>
+     <use xlink:href="#ArialUnicodeMS-208f" transform="translate(1000 0)"/>
+     <use xlink:href="#ArialUnicodeMS-3db0" transform="translate(1100 0)"/>
+     <use xlink:href="#ArialUnicodeMS-44" transform="translate(1200 0)"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_26">
+     <path d="M 292.38952 52.032062
+L 308.38952 52.032062
+L 324.38952 52.032062
+" style="fill: none; stroke: #4058a4; stroke-width: 1.8; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#mf1470fc626" x="308.38952" y="52.032062" style="fill: #4058a4; stroke: #4058a4"/>
+     </g>
+    </g>
+    <g id="text_15">
+     <!-- a = 0.5 -->
+     <g transform="translate(337.18952 57.632062) scale(0.16 -0.16)">
+      <defs>
+       <path id="ArialUnicodeMS-20" d="M 3384 2694
+L 353 2694
+L 353 3219
+L 3384 3219
+L 3384 2694
+z
+M 3384 1300
+L 353 1300
+L 353 1825
+L 3384 1825
+L 3384 1300
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ArialUnicodeMS-44"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(55.609375 0)"/>
+      <use xlink:href="#ArialUnicodeMS-20" transform="translate(83.390625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(141.796875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-13" transform="translate(169.578125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-11" transform="translate(225.1875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-18" transform="translate(252.96875 0)"/>
+     </g>
+    </g>
+    <g id="line2d_27">
+     <path d="M 292.38952 75.039875
+L 308.38952 75.039875
+L 324.38952 75.039875
+" style="fill: none; stroke: #b4433d; stroke-width: 1.8; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#mbf143efcae" x="308.38952" y="75.039875" style="fill: #b4433d; stroke: #b4433d"/>
+     </g>
+    </g>
+    <g id="text_16">
+     <!-- a = -0.5 -->
+     <g transform="translate(337.18952 80.639875) scale(0.16 -0.16)">
+      <use xlink:href="#ArialUnicodeMS-44"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(55.609375 0)"/>
+      <use xlink:href="#ArialUnicodeMS-20" transform="translate(83.390625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(141.796875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-10" transform="translate(169.578125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-13" transform="translate(202.875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-11" transform="translate(258.484375 0)"/>
+      <use xlink:href="#ArialUnicodeMS-18" transform="translate(286.265625 0)"/>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 68.039609 611.614969
+L 406.28952 611.614969
+L 406.28952 360.47459
+L 68.039609 360.47459
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_28">
+      <path d="M 78.609919 611.614969
+L 78.609919 360.47459
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m9152cf2177" x="78.609919" y="611.614969" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <!-- 0 -->
+      <g transform="translate(73.605075 631.719461) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-13"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_30">
+      <path d="M 131.461468 611.614969
+L 131.461468 360.47459
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m9152cf2177" x="131.461468" y="611.614969" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <!-- 1 -->
+      <g transform="translate(126.456624 631.719461) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-14"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_32">
+      <path d="M 184.313016 611.614969
+L 184.313016 360.47459
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m9152cf2177" x="184.313016" y="611.614969" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <!-- 2 -->
+      <g transform="translate(179.308172 631.719461) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-15"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_34">
+      <path d="M 237.164565 611.614969
+L 237.164565 360.47459
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#m9152cf2177" x="237.164565" y="611.614969" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <!-- 3 -->
+      <g transform="translate(232.159721 631.719461) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-16"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_36">
+      <path d="M 290.016113 611.614969
+L 290.016113 360.47459
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#m9152cf2177" x="290.016113" y="611.614969" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <!-- 4 -->
+      <g transform="translate(285.011269 631.719461) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-17"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_38">
+      <path d="M 342.867662 611.614969
+L 342.867662 360.47459
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#m9152cf2177" x="342.867662" y="611.614969" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <!-- 5 -->
+      <g transform="translate(337.862818 631.719461) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-18"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_40">
+      <path d="M 395.71921 611.614969
+L 395.71921 360.47459
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#m9152cf2177" x="395.71921" y="611.614969" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <!-- 6 -->
+      <g transform="translate(390.714367 631.719461) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-19"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_24">
+     <!-- 启动后的输出编号 k -->
+     <g transform="translate(158.164252 654.922508) scale(0.18 -0.18)">
+      <defs>
+       <path id="ArialUnicodeMS-26be" d="M 5428 2822
+L 1672 2822
+Q 1672 1900 1589 1344
+Q 1506 788 1223 328
+Q 941 -131 672 -372
+L 300 -13
+Q 1178 800 1178 1931
+L 1178 4609
+L 3334 4609
+Q 3100 4916 2541 5166
+L 2894 5484
+Q 3538 5197 3822 4819
+L 3584 4609
+L 5428 4609
+L 5428 2822
+z
+M 4941 3291
+L 4941 4141
+L 1663 4141
+L 1663 3291
+L 4941 3291
+z
+M 5313 -353
+L 4825 -353
+L 4825 91
+L 2400 91
+L 2400 -353
+L 1913 -353
+L 1913 2169
+L 5313 2169
+L 5313 -353
+z
+M 4825 556
+L 4825 1703
+L 2400 1703
+L 2400 556
+L 4825 556
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-2537" d="M 5678 3834
+Q 5613 2631 5508 1595
+Q 5403 559 5328 262
+Q 5253 -34 5048 -161
+Q 4844 -288 4591 -288
+Q 4416 -288 4097 -256
+Q 4016 25 3944 238
+Q 4550 172 4644 172
+Q 4703 172 4812 456
+Q 4922 741 5023 1741
+Q 5125 2741 5159 3391
+L 4359 3391
+Q 4366 1738 3883 889
+Q 3400 41 2528 -384
+L 2156 25
+Q 2716 300 3009 634
+Q 2913 850 2719 1075
+Q 1478 731 763 475
+L 428 959
+Q 678 1172 1014 1786
+Q 1350 2400 1503 2906
+L 353 2906
+L 353 3372
+L 3144 3372
+L 3144 2906
+L 2041 2906
+Q 1500 1597 1125 1125
+L 1141 1113
+L 2444 1484
+Q 2397 1556 2125 1797
+L 2478 2047
+Q 3131 1475 3359 997
+Q 3528 1178 3697 1742
+Q 3866 2306 3866 2888
+L 3866 3391
+L 3194 3391
+L 3194 3834
+L 3866 3834
+L 3866 5319
+L 4353 5325
+L 4353 3834
+L 5678 3834
+z
+M 2881 4219
+L 603 4219
+L 603 4659
+L 2881 4659
+L 2881 4219
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-269d" d="M 5925 3138
+L 1631 3138
+L 1631 1850
+Q 1631 747 709 -384
+L 281 -56
+Q 1147 881 1147 1869
+L 1147 4666
+Q 3191 4666 5275 5403
+L 5613 5025
+Q 3828 4219 1631 4178
+L 1631 3603
+L 5925 3603
+L 5925 3138
+z
+M 5388 -409
+L 4903 -409
+L 4903 97
+L 2644 97
+L 2644 -409
+L 2156 -409
+L 2156 2338
+L 5388 2338
+L 5388 -409
+z
+M 4903 563
+L 4903 1869
+L 2644 1869
+L 2644 563
+L 4903 563
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-4913" d="M 5644 4281
+Q 5619 1694 5395 673
+Q 5172 -347 4606 -347
+Q 4350 -347 3609 -134
+L 3525 403
+Q 4247 134 4531 134
+Q 4806 134 4976 1142
+Q 5147 2150 5159 3841
+L 3794 3841
+Q 3550 3166 3053 2497
+L 2719 2713
+L 2719 -147
+L 2216 -147
+L 2216 269
+L 1153 269
+L 1153 -250
+L 647 -250
+L 647 4184
+L 1234 4184
+Q 1494 4644 1625 5313
+L 2088 5125
+Q 1903 4444 1741 4184
+L 2719 4184
+L 2719 2881
+Q 3431 3888 3681 5363
+L 4191 5247
+Q 4106 4869 3916 4281
+L 5644 4281
+z
+M 2216 2484
+L 2216 3719
+L 1153 3719
+L 1153 2484
+L 2216 2484
+z
+M 2216 738
+L 2216 2016
+L 1153 2016
+L 1153 738
+L 2216 738
+z
+M 4775 1369
+L 4313 1166
+Q 4034 1925 3444 2669
+L 3841 2931
+Q 4484 2191 4775 1369
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-2489" d="M 5556 -416
+L 5050 -416
+L 5050 97
+L 1428 97
+L 1428 -416
+L 922 -416
+L 922 2113
+L 1428 2113
+L 1428 581
+L 2981 581
+L 2981 2591
+L 1075 2591
+L 1075 4738
+L 1581 4738
+L 1581 3059
+L 2981 3059
+L 2981 5363
+L 3513 5363
+L 3513 3059
+L 4934 3059
+L 4934 4738
+L 5441 4738
+L 5441 2591
+L 3513 2591
+L 3513 581
+L 5050 581
+L 5050 2094
+L 5556 2094
+L 5556 -416
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-51a5" d="M 5900 122
+Q 5900 -409 5441 -409
+L 4984 -409
+L 4800 63
+Q 5144 31 5350 31
+Q 5447 31 5447 159
+L 5447 1031
+L 5031 1031
+L 5031 172
+L 4581 172
+L 4581 1031
+L 4178 1031
+L 4178 -44
+L 3725 -44
+L 3725 1031
+L 3291 1031
+L 3291 -416
+L 2828 -416
+L 2828 1594
+Q 2628 344 2144 -441
+L 1703 -191
+Q 1913 131 2047 513
+L 459 -56
+L 219 366
+Q 569 497 1181 692
+Q 1794 888 2144 1031
+L 2144 788
+Q 2438 1753 2438 2809
+L 2438 4416
+L 4000 4416
+Q 3753 4803 3272 5063
+L 3681 5356
+Q 4209 5059 4488 4594
+L 4256 4416
+L 5709 4416
+L 5709 3047
+L 2925 3047
+L 2925 2578
+L 5900 2578
+L 5900 122
+z
+M 5222 3500
+L 5222 3963
+L 2925 3963
+L 2925 3500
+L 5222 3500
+z
+M 5447 1472
+L 5447 2113
+L 5031 2113
+L 5031 1472
+L 5447 1472
+z
+M 4581 1472
+L 4581 2113
+L 4178 2113
+L 4178 1472
+L 4581 1472
+z
+M 3725 1472
+L 3725 2113
+L 3291 2113
+L 3291 1472
+L 3725 1472
+z
+M 2241 3584
+Q 1791 2425 1153 1703
+L 1166 1691
+L 2188 1906
+L 2188 1466
+L 647 1081
+L 422 1516
+Q 931 1966 1288 2619
+Q 834 2569 575 2472
+L 353 2881
+Q 831 3466 1253 5141
+L 1716 4922
+Q 1278 3475 959 3009
+L 1497 3066
+Q 1556 3178 1797 3859
+L 2241 3584
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-2686" d="M 4891 3353
+L 1509 3353
+L 1509 5147
+L 4891 5147
+L 4891 3353
+z
+M 4403 3822
+L 4403 4678
+L 1997 4678
+L 1997 3822
+L 4403 3822
+z
+M 5984 2534
+L 2188 2534
+L 2088 1997
+L 5088 1997
+Q 4959 334 4737 -20
+Q 4516 -375 4031 -375
+Q 3856 -375 3256 -319
+L 3116 275
+Q 3681 116 4038 116
+Q 4238 116 4336 355
+Q 4434 594 4506 1528
+L 2003 1528
+L 1888 1050
+L 1381 1131
+L 1663 2534
+L 416 2534
+L 416 3003
+L 5984 3003
+L 5984 2534
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-4e" d="M 3175 0
+L 2484 0
+L 1381 1697
+L 984 1319
+L 984 0
+L 422 0
+L 422 4581
+L 984 4581
+L 984 1972
+L 2316 3316
+L 3047 3316
+L 1778 2088
+L 3175 0
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ArialUnicodeMS-26be"/>
+      <use xlink:href="#ArialUnicodeMS-2537" transform="translate(100 0)"/>
+      <use xlink:href="#ArialUnicodeMS-269d" transform="translate(200 0)"/>
+      <use xlink:href="#ArialUnicodeMS-4913" transform="translate(300 0)"/>
+      <use xlink:href="#ArialUnicodeMS-6222" transform="translate(400 0)"/>
+      <use xlink:href="#ArialUnicodeMS-2489" transform="translate(500 0)"/>
+      <use xlink:href="#ArialUnicodeMS-51a5" transform="translate(600 0)"/>
+      <use xlink:href="#ArialUnicodeMS-2686" transform="translate(700 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(800 0)"/>
+      <use xlink:href="#ArialUnicodeMS-4e" transform="translate(827.78125 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_42">
+      <path d="M 68.039609 611.614969
+L 406.28952 611.614969
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="611.614969" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <!-- 0 -->
+      <g transform="translate(51.029922 618.167215) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-13"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_44">
+      <path d="M 68.039609 564.229992
+L 406.28952 564.229992
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="564.229992" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <!-- 1 -->
+      <g transform="translate(51.029922 570.782238) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-14"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_46">
+      <path d="M 68.039609 516.845015
+L 406.28952 516.845015
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="516.845015" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <!-- 2 -->
+      <g transform="translate(51.029922 523.397261) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-15"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_48">
+      <path d="M 68.039609 469.460038
+L 406.28952 469.460038
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="469.460038" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <!-- 3 -->
+      <g transform="translate(51.029922 476.012284) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-16"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_50">
+      <path d="M 68.039609 422.07506
+L 406.28952 422.07506
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="422.07506" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <!-- 4 -->
+      <g transform="translate(51.029922 428.627306) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-17"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_30">
+     <!-- 方差 / V² -->
+     <g transform="translate(43.250625 520.545717) rotate(-90) scale(0.18 -0.18)">
+      <defs>
+       <path id="ArialUnicodeMS-3848" d="M 5991 3803
+L 2772 3803
+Q 2772 3413 2731 2747
+L 5141 2747
+Q 5119 1750 4973 931
+Q 4828 113 4617 -62
+Q 4406 -238 4166 -238
+Q 3847 -238 3003 -25
+L 2906 544
+Q 3750 238 4056 238
+Q 4178 238 4267 336
+Q 4356 434 4456 970
+Q 4556 1506 4575 2278
+L 2694 2278
+Q 2472 1097 1965 481
+Q 1459 -134 666 -428
+L 331 31
+Q 1184 341 1559 805
+Q 1934 1269 2090 1803
+Q 2247 2338 2247 3803
+L 647 3803
+L 647 4269
+L 2956 4269
+L 2956 5259
+L 3444 5259
+L 3444 4269
+L 5991 4269
+L 5991 3803
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-307d" d="M 5991 -122
+L 1209 -122
+L 1209 347
+L 3284 347
+L 3284 1178
+L 1863 1178
+Q 1419 619 588 159
+L 300 581
+Q 1531 1266 1888 2169
+L 697 2169
+L 697 2631
+L 2981 2631
+L 2981 3188
+L 1319 3188
+L 1319 3634
+L 2981 3634
+L 2981 4122
+L 947 4122
+L 947 4581
+L 2291 4581
+Q 2069 4831 1563 5088
+L 2069 5350
+Q 2581 5003 2822 4588
+L 3647 4588
+Q 4069 4869 4313 5375
+L 4781 5147
+Q 4534 4741 4347 4603
+L 4347 4588
+L 5581 4588
+L 5575 4122
+L 3463 4122
+L 3463 3634
+L 5209 3634
+L 5209 3188
+L 3463 3188
+L 3463 2631
+L 5838 2631
+L 5838 2169
+L 2413 2169
+Q 2375 2000 2150 1644
+L 5497 1644
+L 5497 1178
+L 3763 1178
+L 3763 347
+L 5991 347
+L 5991 -122
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-39" d="M 4225 4581
+L 2431 0
+L 1813 0
+L 38 4581
+L 691 4581
+L 1881 1253
+Q 2016 934 2119 506
+L 2131 506
+Q 2225 872 2369 1253
+L 3609 4581
+L 4225 4581
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-74" d="M 2022 2291
+L 78 2291
+Q 113 2694 884 3251
+Q 1281 3544 1398 3661
+Q 1516 3779 1516 3926
+Q 1516 4088 1403 4178
+Q 1291 4269 1088 4269
+Q 897 4269 786 4197
+Q 675 4126 616 3916
+L 141 3963
+Q 216 4301 455 4471
+Q 694 4641 1094 4641
+Q 1506 4641 1757 4480
+Q 2009 4319 2009 4007
+Q 2009 3797 1909 3627
+Q 1809 3457 1648 3319
+Q 1488 3182 1088 2901
+Q 925 2788 813 2669
+L 2022 2669
+L 2022 2291
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ArialUnicodeMS-3848"/>
+      <use xlink:href="#ArialUnicodeMS-307d" transform="translate(100 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(200 0)"/>
+      <use xlink:href="#ArialUnicodeMS-12" transform="translate(227.78125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(255.5625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-39" transform="translate(283.34375 0)"/>
+      <use xlink:href="#ArialUnicodeMS-74" transform="translate(350.046875 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_52">
+    <path d="M 78.609919 469.460038
+L 131.461468 433.921305
+L 184.313016 425.036621
+L 237.164565 422.815451
+L 290.016113 422.260158
+L 342.867662 422.121335
+L 395.71921 422.086629
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke: #176248; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m16723518cd" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
+z
+" style="stroke: #176248"/>
+    </defs>
+    <g clip-path="url(#p2d690c296e)">
+     <use xlink:href="#m16723518cd" x="78.609919" y="469.460038" style="fill: #176248; stroke: #176248"/>
+     <use xlink:href="#m16723518cd" x="131.461468" y="433.921305" style="fill: #176248; stroke: #176248"/>
+     <use xlink:href="#m16723518cd" x="184.313016" y="425.036621" style="fill: #176248; stroke: #176248"/>
+     <use xlink:href="#m16723518cd" x="237.164565" y="422.815451" style="fill: #176248; stroke: #176248"/>
+     <use xlink:href="#m16723518cd" x="290.016113" y="422.260158" style="fill: #176248; stroke: #176248"/>
+     <use xlink:href="#m16723518cd" x="342.867662" y="422.121335" style="fill: #176248; stroke: #176248"/>
+     <use xlink:href="#m16723518cd" x="395.71921" y="422.086629" style="fill: #176248; stroke: #176248"/>
+    </g>
+   </g>
+   <g id="line2d_53">
+    <path d="M 68.039609 422.07506
+L 406.28952 422.07506
+" clip-path="url(#p2d690c296e)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 68.039609 611.614969
+L 68.039609 360.47459
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 68.039609 611.614969
+L 406.28952 611.614969
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_31">
+    <!-- a=±1/2，输入方差3 -->
+    <g transform="translate(143.52519 354.47459) scale(0.216 -0.216)">
+     <defs>
+      <path id="ArialUnicodeMS-73" d="M 3384 2131
+L 2131 2131
+L 2131 878
+L 1606 878
+L 1606 2131
+L 353 2131
+L 353 2656
+L 1606 2656
+L 1606 3909
+L 2131 3909
+L 2131 2656
+L 3384 2656
+L 3384 2131
+z
+M 3384 0
+L 353 0
+L 353 525
+L 3384 525
+L 3384 0
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#ArialUnicodeMS-44"/>
+     <use xlink:href="#ArialUnicodeMS-20" transform="translate(55.609375 0)"/>
+     <use xlink:href="#ArialUnicodeMS-73" transform="translate(114.015625 0)"/>
+     <use xlink:href="#ArialUnicodeMS-14" transform="translate(172.421875 0)"/>
+     <use xlink:href="#ArialUnicodeMS-12" transform="translate(228.03125 0)"/>
+     <use xlink:href="#ArialUnicodeMS-15" transform="translate(255.8125 0)"/>
+     <use xlink:href="#ArialUnicodeMS-19e8" transform="translate(311.421875 0)"/>
+     <use xlink:href="#ArialUnicodeMS-6222" transform="translate(411.421875 0)"/>
+     <use xlink:href="#ArialUnicodeMS-23f4" transform="translate(511.421875 0)"/>
+     <use xlink:href="#ArialUnicodeMS-3848" transform="translate(611.421875 0)"/>
+     <use xlink:href="#ArialUnicodeMS-307d" transform="translate(711.421875 0)"/>
+     <use xlink:href="#ArialUnicodeMS-16" transform="translate(811.421875 0)"/>
+    </g>
+   </g>
+   <g id="legend_2">
+    <g id="line2d_54">
+     <path d="M 245.78952 566.468485
+L 260.78952 566.468485
+L 275.78952 566.468485
+" style="fill: none; stroke: #176248; stroke-width: 2.5; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#m16723518cd" x="260.78952" y="566.468485" style="fill: #176248; stroke: #176248"/>
+     </g>
+    </g>
+    <g id="text_32">
+     <!-- 零初态集合方差 -->
+     <g transform="translate(287.78952 571.718485) scale(0.15 -0.15)">
+      <defs>
+       <path id="ArialUnicodeMS-6985" d="M 6150 1984
+L 5888 1538
+Q 5159 1638 4372 1984
+L 4372 1753
+L 1900 1753
+L 1900 1953
+Q 1347 1700 531 1472
+L 275 1925
+Q 2419 2475 2950 3181
+L 2950 4044
+L 1119 4044
+L 1119 3309
+L 634 3309
+L 634 4488
+L 2950 4488
+L 2950 4744
+L 941 4744
+L 941 5184
+L 5428 5184
+L 5428 4744
+L 3438 4744
+L 3438 4488
+L 5753 4488
+L 5753 3347
+L 5269 3347
+L 5269 4044
+L 3438 4044
+L 3438 3256
+L 3578 3150
+L 3469 3034
+Q 4394 2238 6150 1984
+z
+M 3928 2203
+Q 3488 2444 3169 2706
+Q 2856 2450 2413 2203
+L 3928 2203
+z
+M 5063 3488
+L 3788 3488
+L 3788 3884
+L 5063 3884
+L 5063 3488
+z
+M 2534 3488
+L 1313 3488
+L 1313 3884
+L 2534 3884
+L 2534 3488
+z
+M 5141 2894
+L 3788 2894
+L 3788 3291
+L 5141 3291
+L 5141 2894
+z
+M 2534 2894
+L 1241 2894
+L 1241 3291
+L 2534 3291
+L 2534 2894
+z
+M 5075 397
+Q 5075 241 4912 97
+Q 4750 -47 4556 -44
+L 3884 -38
+L 3769 397
+L 4434 391
+Q 4581 391 4581 513
+L 4581 922
+L 2828 922
+L 2828 -403
+L 2328 -403
+L 2328 922
+L 1125 922
+L 1125 1394
+L 5075 1394
+L 5075 397
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-24ac" d="M 3084 2803
+Q 2794 2372 2497 2125
+Q 2678 2009 2994 1672
+L 2688 1275
+Q 2309 1703 1813 1966
+L 1813 -469
+L 1325 -469
+L 1325 2009
+Q 1272 1969 1011 1748
+Q 750 1528 531 1394
+L 206 1838
+Q 797 2153 1342 2670
+Q 1888 3188 2075 3647
+L 422 3647
+L 422 4116
+L 1344 4116
+L 1344 5259
+L 1831 5259
+L 1831 4116
+L 2619 4116
+L 2619 3700
+Q 2422 3122 1850 2484
+L 2113 2356
+Q 2388 2591 2663 3091
+L 3084 2803
+z
+M 5753 4844
+L 5759 2381
+Q 5759 1803 5667 923
+Q 5575 44 5400 -122
+Q 5225 -288 4863 -288
+Q 4578 -288 4050 -172
+L 3928 378
+Q 4728 197 4825 197
+Q 4975 197 5048 305
+Q 5122 413 5190 1295
+Q 5259 2178 5259 2619
+L 5259 4353
+L 4206 4353
+Q 4206 2600 4090 1853
+Q 3975 1106 3633 612
+Q 3291 119 2572 -306
+L 2203 91
+Q 2825 431 3137 842
+Q 3450 1253 3551 1717
+Q 3653 2181 3669 2881
+L 3700 4353
+L 2847 4353
+L 2847 4844
+L 5753 4844
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-3290" d="M 5978 2075
+L 5672 1650
+Q 3828 2550 3213 3969
+L 3116 3969
+Q 3003 3581 2841 3309
+Q 3538 2913 3891 2425
+L 3506 2131
+Q 3125 2700 2613 2963
+Q 1934 2106 563 1684
+L 231 2138
+Q 1431 2503 1923 2934
+Q 2416 3366 2613 3969
+L 391 3969
+L 391 4409
+L 2741 4409
+Q 2766 4503 2834 5166
+L 3291 5100
+Q 3281 4706 3213 4409
+L 5831 4409
+L 5831 3969
+L 3713 3969
+Q 4350 2806 5978 2075
+z
+M 3847 1081
+L 3438 781
+Q 3213 1431 2663 1875
+L 3053 2156
+Q 3644 1650 3847 1081
+z
+M 4838 738
+Q 4719 128 4594 -76
+Q 4469 -281 4244 -281
+L 2413 -281
+Q 2234 -281 2100 -159
+Q 1966 -38 1966 122
+L 1966 1894
+L 2450 1894
+L 2450 288
+Q 2450 253 2500 218
+Q 2550 184 2559 184
+L 4147 184
+Q 4209 184 4264 284
+Q 4319 384 4331 519
+L 4372 928
+L 4838 738
+z
+M 1819 1388
+Q 1481 641 666 19
+L 281 372
+Q 1056 947 1459 1638
+L 1819 1388
+z
+M 5997 359
+L 5644 -6
+Q 5234 706 4488 1228
+L 4819 1556
+Q 5531 1078 5997 359
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-6955" d="M 5797 2034
+L 1741 2034
+L 1741 1722
+L 1253 1722
+L 1253 3681
+Q 1066 3472 769 3244
+L 372 3531
+Q 1191 4122 1728 5319
+L 2163 5147
+Q 2069 4913 1919 4672
+L 3303 4672
+Q 3450 4994 3519 5313
+L 4000 5147
+Q 3966 4959 3841 4672
+L 5697 4672
+L 5697 4206
+L 3653 4206
+L 3653 3928
+L 5294 3928
+L 5294 3488
+L 3653 3488
+L 3653 3238
+L 5313 3238
+L 5313 2772
+L 3653 2772
+L 3653 2478
+L 5797 2478
+L 5797 2034
+z
+M 3169 3928
+L 3169 4206
+L 1759 4206
+L 1759 3928
+L 3169 3928
+z
+M 3169 3238
+L 3169 3488
+L 1741 3488
+L 1741 3238
+L 3169 3238
+z
+M 3169 2478
+L 3169 2778
+L 1728 2778
+L 1734 2478
+L 3169 2478
+z
+M 6156 319
+L 5906 -122
+Q 4156 194 3500 1100
+L 3500 -428
+L 3016 -428
+L 3016 1113
+Q 2269 203 628 -141
+L 353 300
+Q 1625 522 2431 1184
+L 647 1184
+L 647 1650
+L 3016 1650
+L 3016 1913
+L 3500 1913
+L 3500 1650
+L 5888 1650
+L 5888 1184
+L 4063 1184
+Q 4756 531 6156 319
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-2697" d="M 6119 2925
+L 5797 2497
+Q 5525 2603 5015 2934
+Q 4506 3266 4200 3555
+Q 3894 3844 3200 4659
+Q 2319 3578 603 2419
+L 256 2803
+Q 2228 4103 3175 5497
+L 3647 5178
+L 3450 4978
+Q 3994 4306 4803 3698
+Q 5613 3091 6119 2925
+z
+M 4691 2597
+L 1638 2597
+L 1638 3084
+L 4691 3084
+L 4691 2597
+z
+M 5063 -434
+L 4556 -434
+L 4556 -38
+L 1838 -38
+L 1838 -469
+L 1331 -469
+L 1331 1906
+L 5063 1906
+L 5063 -434
+z
+M 4556 447
+L 4556 1441
+L 1838 1441
+L 1838 447
+L 4556 447
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ArialUnicodeMS-6985"/>
+      <use xlink:href="#ArialUnicodeMS-24ac" transform="translate(100 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3290" transform="translate(200 0)"/>
+      <use xlink:href="#ArialUnicodeMS-6955" transform="translate(300 0)"/>
+      <use xlink:href="#ArialUnicodeMS-2697" transform="translate(400 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3848" transform="translate(500 0)"/>
+      <use xlink:href="#ArialUnicodeMS-307d" transform="translate(600 0)"/>
+     </g>
+    </g>
+    <g id="line2d_55">
+     <path d="M 245.78952 589.715555
+L 260.78952 589.715555
+L 275.78952 589.715555
+" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.5"/>
+    </g>
+    <g id="text_33">
+     <!-- 稳态方差4 -->
+     <g transform="translate(287.78952 594.965555) scale(0.15 -0.15)">
+      <defs>
+       <path id="ArialUnicodeMS-4cc2" d="M 5600 1703
+L 2694 1703
+L 2694 2169
+L 5113 2169
+L 5113 2559
+L 2572 2559
+L 2572 3028
+L 5113 3028
+L 5113 3384
+L 2816 3384
+L 2816 3634
+L 2572 3531
+L 2297 3938
+Q 3206 4325 3413 5338
+L 3866 5184
+L 3738 4806
+L 5106 4806
+L 5106 4416
+Q 4956 4041 4838 3853
+L 5600 3853
+L 5600 1703
+z
+M 4581 4341
+L 3519 4341
+Q 3363 4094 3078 3853
+L 4281 3853
+Q 4450 4059 4581 4341
+z
+M 2547 2003
+Q 2359 1869 2125 1747
+Q 1956 2269 1650 2606
+L 1650 -391
+L 1166 -391
+L 1166 2259
+L 1153 2272
+Q 944 1575 488 1056
+L 122 1388
+Q 844 2225 1075 3272
+L 397 3272
+L 397 3738
+L 1166 3738
+L 1166 4397
+Q 644 4325 403 4325
+L 128 4819
+Q 1019 4778 2181 5159
+Q 2334 4891 2425 4794
+Q 2034 4619 1650 4506
+L 1650 3738
+L 2297 3738
+L 2297 3272
+L 1650 3272
+L 1650 2931
+L 1844 3053
+Q 2375 2541 2547 2003
+z
+M 4494 844
+L 4084 616
+Q 3963 994 3616 1422
+L 4000 1625
+Q 4394 1200 4494 844
+z
+M 5178 588
+Q 4972 -88 4722 -122
+L 4531 -147
+L 3500 -147
+Q 3259 -147 3098 -26
+Q 2938 94 2938 288
+L 2938 1528
+L 3425 1528
+L 3425 422
+Q 3434 391 3478 355
+Q 3522 319 3553 319
+L 4538 319
+Q 4628 319 4659 426
+Q 4691 534 4728 844
+L 5178 588
+z
+M 6059 347
+L 5697 -13
+Q 5394 678 4728 1113
+L 5031 1441
+Q 5725 956 6059 347
+z
+M 2869 1172
+Q 2638 363 2125 -50
+L 1728 288
+Q 2272 731 2472 1403
+L 2869 1172
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ArialUnicodeMS-4cc2"/>
+      <use xlink:href="#ArialUnicodeMS-3290" transform="translate(100 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3848" transform="translate(200 0)"/>
+      <use xlink:href="#ArialUnicodeMS-307d" transform="translate(300 0)"/>
+      <use xlink:href="#ArialUnicodeMS-17" transform="translate(400 0)"/>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_8">
+    <path d="M 68.039609 940.653309
+L 406.28952 940.653309
+L 406.28952 689.51293
+L 68.039609 689.51293
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_15">
+     <g id="line2d_56">
+      <path d="M 68.039609 940.653309
+L 68.039609 689.51293
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_57">
+      <g>
+       <use xlink:href="#m9152cf2177" x="68.039609" y="940.653309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <!-- -1.0 -->
+      <g transform="translate(52.532891 960.757801) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-10"/>
+       <use xlink:href="#ArialUnicodeMS-14" transform="translate(33.296875 0)"/>
+       <use xlink:href="#ArialUnicodeMS-11" transform="translate(88.90625 0)"/>
+       <use xlink:href="#ArialUnicodeMS-13" transform="translate(116.6875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_58">
+      <path d="M 152.602087 940.653309
+L 152.602087 689.51293
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_59">
+      <g>
+       <use xlink:href="#m9152cf2177" x="152.602087" y="940.653309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <!-- -0.5 -->
+      <g transform="translate(137.095368 960.757801) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-10"/>
+       <use xlink:href="#ArialUnicodeMS-13" transform="translate(33.296875 0)"/>
+       <use xlink:href="#ArialUnicodeMS-11" transform="translate(88.90625 0)"/>
+       <use xlink:href="#ArialUnicodeMS-18" transform="translate(116.6875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_60">
+      <path d="M 237.164565 940.653309
+L 237.164565 689.51293
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_61">
+      <g>
+       <use xlink:href="#m9152cf2177" x="237.164565" y="940.653309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <!-- 0.0 -->
+      <g transform="translate(224.654565 960.757801) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-13"/>
+       <use xlink:href="#ArialUnicodeMS-11" transform="translate(55.609375 0)"/>
+       <use xlink:href="#ArialUnicodeMS-13" transform="translate(83.390625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_62">
+      <path d="M 321.727042 940.653309
+L 321.727042 689.51293
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_63">
+      <g>
+       <use xlink:href="#m9152cf2177" x="321.727042" y="940.653309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <!-- 0.5 -->
+      <g transform="translate(309.217042 960.757801) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-13"/>
+       <use xlink:href="#ArialUnicodeMS-11" transform="translate(55.609375 0)"/>
+       <use xlink:href="#ArialUnicodeMS-18" transform="translate(83.390625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_64">
+      <path d="M 406.28952 940.653309
+L 406.28952 689.51293
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_65">
+      <g>
+       <use xlink:href="#m9152cf2177" x="406.28952" y="940.653309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_38">
+      <!-- 1.0 -->
+      <g transform="translate(393.77952 960.757801) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-14"/>
+       <use xlink:href="#ArialUnicodeMS-11" transform="translate(55.609375 0)"/>
+       <use xlink:href="#ArialUnicodeMS-13" transform="translate(83.390625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_39">
+     <!-- 离散角频率 Ω/π -->
+     <g transform="translate(174.239096 983.820223) scale(0.18 -0.18)">
+      <defs>
+       <path id="ArialUnicodeMS-4c4a" d="M 6009 4063
+L 4447 4063
+L 4447 4050
+L 4603 3938
+Q 4181 3625 3903 3469
+Q 4175 3334 4544 2994
+L 4384 2828
+L 4666 2828
+L 4666 3944
+L 5159 3944
+L 5159 2356
+L 3334 2356
+L 3341 1875
+L 5459 1875
+L 5459 84
+Q 5459 -94 5329 -226
+Q 5200 -359 5025 -359
+L 4288 -359
+L 4122 141
+L 4325 122
+Q 4219 363 4166 428
+L 2241 84
+L 1894 556
+Q 2572 622 2847 672
+L 2847 1416
+L 1538 1416
+L 1538 -416
+L 1044 -416
+L 1044 1416
+L 506 1416
+L 506 1881
+L 1044 1881
+L 1044 2297
+L 1538 2291
+L 1538 1875
+L 2847 1875
+L 2847 2363
+L 1288 2363
+L 1288 3981
+L 1778 3981
+L 1778 2828
+L 2138 2828
+L 1875 3116
+Q 2394 3269 2859 3488
+Q 2550 3700 1959 3866
+L 2156 4063
+L 441 4063
+L 441 4531
+L 3128 4531
+Q 3028 4722 2584 5050
+L 2913 5363
+Q 3394 5066 3675 4588
+L 3616 4531
+L 6009 4531
+L 6009 4063
+z
+M 3981 4050
+L 2778 4063
+L 2775 4063
+Q 2781 4059 2790 4053
+Q 2800 4047 2819 4041
+L 2906 3997
+Q 3241 3844 3419 3744
+L 3981 4050
+z
+M 3975 2822
+Q 3697 3075 3378 3194
+Q 2903 2956 2553 2834
+L 2553 2822
+L 3975 2822
+z
+M 4966 225
+L 4966 1409
+L 3341 1409
+L 3341 756
+Q 3519 781 3878 856
+Q 3800 963 3591 1125
+L 3969 1394
+Q 4584 834 4769 325
+L 4391 122
+L 4391 109
+L 4838 109
+Q 4966 109 4966 225
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-37f2" d="M 6119 -72
+L 5759 -459
+Q 5122 81 4703 716
+Q 4200 19 3553 -447
+L 3200 -78
+Q 4091 575 4422 1197
+Q 4100 1756 3909 2725
+L 3597 2259
+L 3244 2463
+L 3244 141
+Q 3244 -41 3100 -155
+Q 2956 -269 2786 -287
+Q 2616 -306 2150 -306
+L 1984 184
+L 2597 166
+Q 2759 156 2759 325
+L 2759 703
+L 1394 703
+L 1394 -325
+L 934 -325
+L 934 2766
+L 3244 2766
+L 3238 2619
+Q 3409 2844 3559 3109
+L 416 3109
+L 416 3578
+L 1147 3578
+L 1147 4166
+L 634 4166
+L 634 4634
+L 1147 4634
+L 1147 5253
+L 1631 5253
+L 1631 4634
+L 2394 4634
+L 2394 5253
+L 2881 5253
+L 2881 4634
+L 3378 4634
+L 3378 4166
+L 2881 4166
+L 2881 3578
+L 3609 3578
+L 3609 3169
+Q 4084 4338 4063 5338
+L 4513 5234
+Q 4513 4653 4403 4038
+L 5844 4038
+L 5844 3572
+L 5484 3572
+Q 5388 2072 4959 1197
+Q 5288 569 6119 -72
+z
+M 2394 3578
+L 2394 4166
+L 1631 4166
+L 1631 3578
+L 2394 3578
+z
+M 4984 3572
+L 4250 3572
+Q 4394 2369 4672 1772
+Q 4966 2381 4984 3572
+z
+M 2759 1966
+L 2759 2297
+L 1394 2297
+L 1394 1966
+L 2759 1966
+z
+M 2759 1172
+L 2759 1497
+L 1394 1497
+L 1394 1172
+L 2759 1172
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-5c61" d="M 5522 219
+Q 5522 -25 5362 -175
+Q 5203 -325 4947 -325
+L 4353 -325
+L 4159 159
+Q 4641 128 4716 128
+Q 5038 128 5038 319
+L 5038 1119
+L 1972 1119
+Q 1875 753 1654 400
+Q 1434 47 806 -384
+L 441 -31
+Q 1269 584 1412 1081
+Q 1556 1578 1556 2106
+L 1556 3231
+Q 1156 2891 891 2741
+L 519 3084
+Q 2013 4056 2431 5434
+L 2881 5288
+Q 2834 5081 2725 4838
+L 4947 4838
+L 4947 4469
+Q 4678 3916 4575 3803
+L 5522 3803
+L 5522 219
+z
+M 4366 4378
+L 2516 4378
+Q 2331 4050 2113 3803
+L 3981 3803
+Q 4125 3947 4366 4378
+z
+M 5038 2706
+L 5038 3341
+L 3775 3341
+L 3775 2706
+L 5038 2706
+z
+M 3291 2706
+L 3291 3341
+L 2041 3341
+L 2041 2706
+L 3291 2706
+z
+M 5038 1581
+L 5038 2247
+L 3775 2247
+L 3775 1581
+L 5038 1581
+z
+M 3291 1581
+L 3291 2247
+L 2041 2247
+Q 2041 1788 2009 1581
+L 3291 1581
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-6b20" d="M 3091 2875
+L 403 2875
+L 403 3341
+L 800 3341
+L 800 4781
+L 1259 4781
+L 1259 3341
+L 1741 3341
+L 1741 5275
+L 2216 5275
+L 2216 4500
+L 2938 4500
+L 2938 4056
+L 2216 4056
+L 2216 3341
+L 3091 3341
+L 3091 2875
+z
+M 5959 4569
+L 4744 4569
+Q 4644 4125 4556 3950
+L 5728 3950
+L 5728 941
+L 5241 941
+L 5241 3481
+L 3731 3481
+L 3731 941
+L 3238 941
+L 3238 3950
+L 4050 3950
+Q 4116 4056 4256 4569
+L 2950 4569
+L 2950 5013
+L 5959 5013
+L 5959 4569
+z
+M 4738 3084
+Q 4738 2100 4695 1683
+Q 4653 1266 4414 808
+Q 4175 350 3745 62
+Q 3316 -225 2784 -428
+L 2472 -13
+Q 3303 266 3672 642
+Q 4041 1019 4166 1469
+Q 4291 1919 4269 3084
+L 4738 3084
+z
+M 3047 2369
+Q 2866 1350 2228 618
+Q 1591 -113 653 -428
+L 325 -31
+Q 1363 278 1959 1038
+L 1656 1038
+L 1656 2772
+L 2138 2772
+L 2138 1294
+Q 2441 1772 2516 2138
+L 2591 2516
+L 3041 2369
+L 3047 2369
+z
+M 1416 2431
+Q 1241 1606 769 1056
+L 341 1325
+Q 794 1781 997 2606
+L 1409 2431
+L 1416 2431
+z
+M 6125 31
+L 5778 -359
+Q 5203 328 4513 672
+L 4813 991
+Q 5509 669 6125 31
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-4616" d="M 5663 4313
+L 3469 4313
+Q 3113 3806 2828 3488
+L 3244 3309
+Q 3453 3538 3822 4078
+L 4263 3872
+Q 3531 2878 3022 2356
+L 3809 2406
+Q 3738 2594 3591 2822
+L 4019 2969
+Q 4375 2419 4459 1813
+L 3988 1678
+Q 3988 1806 3938 1966
+L 2150 1819
+L 1997 2316
+L 2431 2328
+Q 2616 2500 2931 2906
+Q 2372 3163 1978 3278
+L 2203 3731
+L 2419 3647
+Q 2634 3900 2888 4313
+L 709 4313
+L 709 4781
+L 2956 4781
+L 2956 5375
+L 3444 5375
+L 3444 4781
+L 5663 4781
+L 5663 4313
+z
+M 5734 3922
+Q 5091 3316 4581 3128
+L 4294 3553
+Q 4947 3791 5447 4281
+L 5734 3922
+z
+M 1984 3397
+L 1619 3059
+Q 1263 3534 653 3853
+L 947 4184
+Q 1531 3975 1984 3397
+z
+M 2131 2597
+Q 1419 2031 763 1813
+L 459 2209
+Q 1238 2447 1863 2994
+L 2131 2597
+z
+M 5906 2216
+L 5619 1831
+Q 5109 2341 4306 2553
+L 4550 2938
+Q 5391 2722 5906 2216
+z
+M 5941 1038
+L 3456 1038
+L 3456 -441
+L 2963 -441
+L 2963 1038
+L 459 1038
+L 459 1503
+L 2963 1503
+L 2963 1831
+L 3456 1831
+L 3456 1503
+L 5941 1503
+L 5941 1038
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-2d6" d="M 4519 0
+L 2731 0
+L 2731 513
+Q 3847 1050 3847 2400
+Q 3847 3175 3459 3658
+Q 3072 4141 2425 4141
+Q 1800 4141 1406 3656
+Q 1013 3172 1013 2400
+Q 1013 1072 2119 513
+L 2119 0
+L 331 0
+L 331 544
+L 1338 544
+Q 384 1309 384 2503
+Q 384 3447 937 4053
+Q 1491 4659 2425 4659
+Q 3347 4659 3908 4046
+Q 4469 3434 4469 2503
+Q 4469 1338 3513 544
+L 4519 544
+L 4519 0
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-2ed" d="M 4238 2853
+L 3422 2853
+L 3422 0
+L 2856 0
+L 2856 2853
+L 1481 2853
+L 1481 0
+L 919 0
+L 919 2853
+L 103 2853
+L 103 3316
+L 4238 3316
+L 4238 2853
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ArialUnicodeMS-4c4a"/>
+      <use xlink:href="#ArialUnicodeMS-37f2" transform="translate(100 0)"/>
+      <use xlink:href="#ArialUnicodeMS-5c61" transform="translate(200 0)"/>
+      <use xlink:href="#ArialUnicodeMS-6b20" transform="translate(300 0)"/>
+      <use xlink:href="#ArialUnicodeMS-4616" transform="translate(400 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(500 0)"/>
+      <use xlink:href="#ArialUnicodeMS-2d6" transform="translate(527.78125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-12" transform="translate(603.5625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-2ed" transform="translate(631.34375 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_10">
+     <g id="line2d_66">
+      <path d="M 68.039609 940.653309
+L 406.28952 940.653309
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_67">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="940.653309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <!-- 0 -->
+      <g transform="translate(51.029922 947.205555) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-13"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_68">
+      <path d="M 68.039609 877.868214
+L 406.28952 877.868214
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_69">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="877.868214" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <!-- 4 -->
+      <g transform="translate(51.029922 884.42046) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-17"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_70">
+      <path d="M 68.039609 815.08312
+L 406.28952 815.08312
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_71">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="815.08312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <!-- 8 -->
+      <g transform="translate(51.029922 821.635366) scale(0.18 -0.18)">
+       <defs>
+        <path id="ArialUnicodeMS-1b" d="M 2425 2478
+Q 3284 2203 3284 1306
+Q 3284 716 2862 319
+Q 2441 -78 1778 -78
+Q 1109 -78 689 322
+Q 269 722 269 1325
+Q 269 1759 505 2084
+Q 741 2409 1141 2478
+L 1141 2491
+Q 453 2703 453 3419
+Q 453 3925 815 4264
+Q 1178 4603 1766 4603
+Q 2363 4603 2730 4253
+Q 3097 3903 3097 3406
+Q 3097 2731 2425 2491
+L 2425 2478
+z
+M 1778 2700
+Q 2094 2700 2308 2901
+Q 2522 3103 2522 3406
+Q 2522 3716 2305 3928
+Q 2088 4141 1772 4141
+Q 1450 4141 1240 3931
+Q 1031 3722 1031 3438
+Q 1031 3097 1247 2898
+Q 1463 2700 1778 2700
+z
+M 1778 384
+Q 2175 384 2440 640
+Q 2706 897 2706 1306
+Q 2706 1716 2432 1978
+Q 2159 2241 1766 2241
+Q 1356 2241 1100 1970
+Q 844 1700 844 1319
+Q 844 922 1108 653
+Q 1372 384 1778 384
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#ArialUnicodeMS-1b"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_72">
+      <path d="M 68.039609 752.298025
+L 406.28952 752.298025
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.12; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_73">
+      <g>
+       <use xlink:href="#m0e41070c38" x="68.039609" y="752.298025" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <!-- 12 -->
+      <g transform="translate(41.020234 758.850271) scale(0.18 -0.18)">
+       <use xlink:href="#ArialUnicodeMS-14"/>
+       <use xlink:href="#ArialUnicodeMS-15" transform="translate(55.609375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_44">
+     <!-- 稳态角频率PSD / V² -->
+     <g transform="translate(33.240938 895.090307) rotate(-90) scale(0.18 -0.18)">
+      <defs>
+       <path id="ArialUnicodeMS-33" d="M 494 4581
+L 2222 4581
+Q 2631 4581 2926 4540
+Q 3222 4500 3475 4329
+Q 3728 4159 3858 3867
+Q 3988 3575 3988 3256
+Q 3988 2622 3580 2239
+Q 3172 1856 2272 1856
+L 1100 1856
+L 1100 0
+L 494 0
+L 494 4581
+z
+M 1100 2400
+L 2278 2400
+Q 3359 2400 3359 3238
+Q 3359 3513 3218 3723
+Q 3078 3934 2873 3986
+Q 2669 4038 2266 4038
+L 1100 4038
+L 1100 2400
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-36" d="M 3213 3238
+Q 3175 3675 2897 3895
+Q 2619 4116 2100 4116
+Q 1631 4116 1337 3941
+Q 1044 3766 1044 3431
+Q 1044 3134 1270 2989
+Q 1497 2844 2138 2700
+Q 2706 2575 3065 2444
+Q 3425 2313 3681 2036
+Q 3938 1759 3938 1294
+Q 3938 703 3467 312
+Q 2997 -78 2241 -78
+Q 1275 -78 795 353
+Q 316 784 288 1472
+L 863 1522
+Q 903 972 1287 720
+Q 1672 469 2216 469
+Q 2725 469 3039 678
+Q 3353 888 3353 1247
+Q 3353 1622 3025 1794
+Q 2697 1966 1923 2133
+Q 1150 2300 809 2603
+Q 469 2906 469 3391
+Q 469 3941 900 4300
+Q 1331 4659 2075 4659
+Q 2838 4659 3302 4301
+Q 3766 3944 3794 3284
+L 3213 3238
+z
+" transform="scale(0.015625)"/>
+       <path id="ArialUnicodeMS-27" d="M 513 4581
+L 2094 4581
+Q 2509 4581 2809 4539
+Q 3109 4497 3382 4333
+Q 3656 4169 3861 3881
+Q 4066 3594 4183 3220
+Q 4300 2847 4300 2316
+Q 4300 1303 3819 651
+Q 3338 0 2163 0
+L 513 0
+L 513 4581
+z
+M 1119 544
+L 2100 544
+Q 2400 544 2636 581
+Q 2872 619 3114 784
+Q 3356 950 3515 1328
+Q 3675 1706 3675 2328
+Q 3675 2672 3614 2970
+Q 3553 3269 3389 3514
+Q 3225 3759 3012 3873
+Q 2800 3988 2598 4013
+Q 2397 4038 2081 4038
+L 1119 4038
+L 1119 544
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ArialUnicodeMS-4cc2"/>
+      <use xlink:href="#ArialUnicodeMS-3290" transform="translate(100 0)"/>
+      <use xlink:href="#ArialUnicodeMS-5c61" transform="translate(200 0)"/>
+      <use xlink:href="#ArialUnicodeMS-6b20" transform="translate(300 0)"/>
+      <use xlink:href="#ArialUnicodeMS-4616" transform="translate(400 0)"/>
+      <use xlink:href="#ArialUnicodeMS-33" transform="translate(500 0)"/>
+      <use xlink:href="#ArialUnicodeMS-36" transform="translate(566.703125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-27" transform="translate(633.40625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(705.625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-12" transform="translate(733.40625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(761.1875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-39" transform="translate(788.96875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-74" transform="translate(855.671875 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_74">
+    <path d="M 68.039609 919.724944
+L 76.495857 919.609797
+L 84.613855 919.278247
+L 92.393603 918.745472
+L 99.835101 918.020937
+L 106.938349 917.110206
+L 113.703347 916.016398
+L 119.791846 914.814859
+L 125.542094 913.461901
+L 130.954093 911.964643
+L 136.027841 910.332799
+L 140.76334 908.579585
+L 145.160589 906.722519
+L 149.219588 904.784052
+L 153.278587 902.599706
+L 156.999336 900.351663
+L 160.720085 897.836509
+L 164.102584 895.288045
+L 167.485083 892.45832
+L 170.867582 889.312462
+L 173.911831 886.178588
+L 176.956081 882.725231
+L 180.00033 878.917709
+L 183.044579 874.718574
+L 185.750578 870.625187
+L 188.456578 866.162228
+L 191.162577 861.300948
+L 193.868576 856.013962
+L 196.574575 850.277137
+L 199.618825 843.263154
+L 202.663074 835.645829
+L 205.707323 827.437682
+L 209.089822 817.683295
+L 213.487071 804.23236
+L 221.943319 778.113458
+L 224.649318 770.597087
+L 226.678817 765.543006
+L 228.370067 761.82191
+L 230.061317 758.626985
+L 231.414316 756.496224
+L 232.767316 754.776926
+L 233.782066 753.773086
+L 234.796815 753.023825
+L 235.811565 752.535663
+L 236.826315 752.312895
+L 237.841065 752.357493
+L 238.855814 752.66906
+L 239.870564 753.244845
+L 240.885314 754.079797
+L 241.900063 755.16668
+L 243.253063 756.991459
+L 244.606063 759.220467
+L 246.297312 762.526362
+L 247.988562 766.343845
+L 250.018061 771.493147
+L 252.385811 778.113458
+L 255.76831 788.321081
+L 266.930557 822.637846
+L 270.313056 832.068843
+L 273.357305 839.952078
+L 276.401554 847.234018
+L 279.445804 853.916508
+L 282.490053 860.020128
+L 285.534302 865.576932
+L 288.578551 870.625187
+L 291.6228 875.205702
+L 294.667049 879.359399
+L 297.711299 883.125768
+L 300.755548 886.541967
+L 303.799797 889.642356
+L 307.182296 892.75491
+L 310.564795 895.555009
+L 313.947294 898.077106
+L 317.668043 900.566567
+L 321.388792 902.791941
+L 325.447791 904.954539
+L 329.50679 906.873928
+L 333.904039 908.712893
+L 338.639538 910.449135
+L 343.713287 912.065214
+L 349.125285 913.547931
+L 354.875534 914.887537
+L 360.964032 916.076832
+L 367.39078 917.110206
+L 374.494028 918.020937
+L 381.935526 918.745472
+L 389.715274 919.278247
+L 397.833272 919.609797
+L 405.95127 919.724761
+L 406.28952 919.724944
+L 406.28952 919.724944
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #4058a4; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_75">
+    <path d="M 68.039609 752.298025
+L 69.054359 752.431773
+L 70.069109 752.831834
+L 71.083859 753.49468
+L 72.098608 754.414517
+L 73.451608 756.026731
+L 74.804608 758.05732
+L 76.157607 760.476782
+L 77.848857 763.996119
+L 79.878356 768.84849
+L 82.246106 775.20783
+L 85.290355 784.162057
+L 90.364103 799.988397
+L 95.776102 816.675408
+L 99.496851 827.437682
+L 102.87935 836.521858
+L 105.923599 844.072245
+L 108.967849 851.019538
+L 112.012098 857.377016
+L 115.056347 863.172393
+L 118.100596 868.441714
+L 121.144845 873.225024
+L 124.189095 877.563431
+L 127.233344 881.497205
+L 130.277593 885.06462
+L 133.321842 888.301316
+L 136.366091 891.240008
+L 139.74859 894.191765
+L 143.13109 896.848815
+L 146.851839 899.469751
+L 150.572588 901.811076
+L 154.631586 904.084869
+L 158.690585 906.101744
+L 163.087834 908.033145
+L 167.823333 909.855994
+L 172.897082 911.552446
+L 178.30908 913.109219
+L 184.059329 914.516751
+L 190.147827 915.768249
+L 196.574575 916.858682
+L 203.339574 917.783745
+L 210.781072 918.569637
+L 218.56082 919.160208
+L 226.678817 919.547567
+L 234.796815 919.715945
+L 243.253063 919.665351
+L 251.371061 919.39791
+L 259.489059 918.905699
+L 267.268807 918.205239
+L 274.372055 917.347933
+L 281.137053 916.312304
+L 287.563801 915.101231
+L 293.31405 913.801006
+L 298.726048 912.361125
+L 303.799797 910.791442
+L 308.535296 909.105108
+L 312.932545 907.319328
+L 317.329794 905.290473
+L 321.388792 903.170659
+L 325.109541 900.989861
+L 328.83029 898.550912
+L 332.21279 896.080639
+L 335.595289 893.338763
+L 338.977788 890.29166
+L 342.022037 887.257083
+L 345.066286 883.913929
+L 348.110535 880.228494
+L 351.154785 876.164211
+L 353.860784 872.20196
+L 356.566783 867.880985
+L 359.272782 863.172393
+L 361.978782 858.048099
+L 364.684781 852.482484
+L 367.39078 846.454742
+L 370.435029 839.105657
+L 373.479279 831.156618
+L 376.861778 821.658779
+L 380.582527 810.524643
+L 387.685775 788.321081
+L 391.406524 777.134747
+L 394.112523 769.715325
+L 396.142023 764.760225
+L 397.833272 761.138524
+L 399.524522 758.05732
+L 400.877521 756.026731
+L 402.230521 754.414517
+L 403.245271 753.49468
+L 404.260021 752.831834
+L 405.27477 752.431773
+L 406.28952 752.298025
+L 406.28952 752.298025
+" clip-path="url(#p5943540a16)" style="fill: none; stroke: #b4433d; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 68.039609 940.653309
+L 68.039609 689.51293
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 68.039609 940.653309
+L 406.28952 940.653309
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_45">
+    <!-- 方差都为4，谱峰位置不同 -->
+    <g transform="translate(112.358752 683.51293) scale(0.216 -0.216)">
+     <defs>
+      <path id="ArialUnicodeMS-638c" d="M 4078 3072
+L 2881 3072
+Q 2575 2784 2259 2566
+L 3622 2566
+L 3622 -416
+L 3138 -416
+L 3138 0
+L 1759 0
+L 1759 -416
+L 1275 -416
+L 1275 1997
+L 628 1663
+L 319 2069
+Q 1541 2591 2169 3066
+L 2169 3072
+L 513 3072
+L 513 3541
+L 1894 3541
+L 1894 4147
+L 850 4147
+L 850 4588
+L 1894 4588
+L 1894 5344
+L 2381 5344
+L 2381 4588
+L 3250 4588
+L 3250 4219
+L 3263 4219
+L 3681 4831
+L 4044 4544
+Q 3803 4150 3303 3541
+L 4078 3541
+L 4078 3072
+z
+M 3194 4147
+L 2381 4147
+L 2381 3541
+L 2688 3541
+Q 2900 3763 3194 4147
+z
+M 3138 1544
+L 3138 2106
+L 1759 2106
+L 1759 1544
+L 3138 1544
+z
+M 3138 469
+L 3138 1075
+L 1759 1075
+L 1759 469
+L 3138 469
+z
+M 5381 2894
+Q 6075 2116 6075 1428
+Q 6075 1025 5884 759
+Q 5694 494 5356 494
+Q 5269 494 4806 563
+L 4691 1094
+Q 5213 966 5306 966
+Q 5600 966 5600 1409
+Q 5600 2113 4831 2803
+Q 5225 3716 5503 4609
+L 4653 4609
+L 4653 -416
+L 4166 -428
+L 4166 5050
+L 5972 5050
+L 5972 4641
+Q 5972 4447 5381 2894
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-20c9" d="M 5350 3828
+L 5306 2566
+Q 5281 1881 5236 1293
+Q 5191 706 5117 340
+Q 5044 -25 4945 -145
+Q 4847 -266 4720 -327
+Q 4594 -388 4428 -388
+Q 4206 -388 3700 -275
+L 3622 225
+Q 3725 206 3978 145
+Q 4231 84 4384 84
+Q 4459 84 4545 143
+Q 4631 203 4731 1045
+Q 4831 1888 4863 3359
+L 3181 3359
+Q 3169 2088 2673 1128
+Q 2178 169 953 -416
+L 622 13
+Q 1219 216 1762 723
+Q 2306 1231 2511 2029
+Q 2716 2828 2694 3359
+L 525 3359
+L 525 3828
+L 2694 3828
+L 2694 5294
+Q 3047 5306 3181 5306
+L 3181 3828
+L 5350 3828
+z
+M 2284 4231
+L 1869 3903
+Q 1706 4347 1056 4781
+L 1453 5081
+Q 2041 4650 2284 4231
+z
+M 4500 1350
+L 4063 1081
+Q 3913 1684 3219 2419
+L 3622 2656
+Q 4219 2072 4500 1350
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-5ec0" d="M 6022 2328
+L 2131 2328
+L 2131 2797
+L 3444 2797
+L 3444 4116
+L 2406 4116
+L 2406 4581
+L 3475 4581
+Q 3247 4919 2753 5141
+L 3116 5403
+Q 3631 5163 3903 4763
+L 3681 4588
+L 3694 4581
+L 4347 4581
+Q 4641 4869 4922 5381
+L 5338 5153
+Q 5097 4741 4884 4594
+L 4884 4581
+L 5772 4581
+L 5772 4116
+L 4744 4116
+L 4744 2797
+L 6022 2797
+L 6022 2328
+z
+M 4256 2797
+L 4256 4116
+L 3928 4116
+L 3928 2797
+L 4256 2797
+z
+M 2016 4359
+L 1606 4050
+Q 1303 4656 800 5019
+L 1141 5313
+Q 1681 4941 2016 4359
+z
+M 3353 3169
+L 2925 2931
+Q 2847 3372 2431 3853
+L 2816 4031
+Q 3213 3659 3353 3169
+z
+M 5678 3822
+Q 5509 3197 5253 2906
+L 4838 3138
+Q 5138 3419 5259 4025
+L 5678 3822
+z
+M 2484 341
+L 1497 -197
+L 1209 219
+Q 1259 269 1259 475
+L 1259 2956
+L 384 2956
+L 384 3425
+L 1747 3425
+L 1747 459
+L 2484 863
+L 2484 341
+z
+M 5516 -397
+L 5031 -397
+L 5031 -44
+L 3250 -44
+L 3250 -397
+L 2766 -397
+L 2766 2022
+L 5516 2022
+L 5516 -397
+z
+M 5031 1234
+L 5031 1556
+L 3250 1556
+L 3250 1234
+L 5031 1234
+z
+M 5031 422
+L 5031 794
+L 3250 794
+L 3250 422
+L 5031 422
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-2f7f" d="M 6150 2847
+L 5875 2413
+Q 5766 2438 5638 2478
+L 5638 2034
+L 4469 2034
+L 4469 1753
+L 5394 1753
+L 5394 1288
+L 4469 1288
+L 4469 972
+L 5869 972
+L 5869 506
+L 4469 506
+L 4469 -416
+L 3981 -416
+L 3981 506
+L 2559 506
+L 2559 972
+L 3981 972
+L 3981 1288
+L 3041 1288
+L 3041 1753
+L 3981 1753
+L 3981 2034
+L 2797 2034
+L 2797 2463
+L 2534 2363
+L 2363 2644
+L 2363 831
+L 947 831
+L 947 366
+L 494 366
+L 494 4128
+L 947 4128
+L 947 1313
+L 1197 1313
+L 1197 5228
+L 1650 5228
+L 1650 1313
+L 1906 1313
+L 1906 4128
+L 2363 4128
+L 2363 2816
+Q 3128 3025 3909 3431
+Q 3684 3644 3481 3903
+Q 3250 3616 2931 3341
+L 2566 3616
+Q 3369 4306 3584 5375
+L 4044 5228
+Q 4038 5163 3981 5011
+Q 3925 4859 3903 4788
+L 5441 4788
+L 5441 4378
+Q 5191 3850 4672 3397
+Q 5069 3134 6150 2847
+z
+M 4856 4319
+L 3763 4319
+Q 4022 3938 4306 3700
+Q 4700 4013 4856 4319
+z
+M 5569 2497
+Q 4831 2697 4269 3109
+Q 3416 2641 2894 2497
+L 3981 2497
+L 3981 2888
+L 4469 2888
+L 4469 2497
+L 5569 2497
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-21dc" d="M 2234 5069
+Q 2181 4844 1950 4253
+L 1722 3681
+L 1722 -453
+L 1234 -453
+L 1234 2841
+Q 1053 2572 697 2188
+L 263 2503
+Q 1219 3441 1772 5294
+L 2234 5069
+z
+M 5759 3525
+L 2194 3525
+L 2194 3988
+L 3700 3988
+L 3700 5253
+L 4197 5253
+L 4197 3988
+L 5759 3988
+L 5759 3525
+z
+M 6059 -56
+L 2053 -56
+L 2053 409
+L 3781 409
+Q 4728 2066 4794 3425
+L 5306 3291
+Q 5141 1972 4325 409
+L 6059 409
+L 6059 -56
+z
+M 3769 856
+L 3250 756
+Q 3222 2009 2559 3103
+L 3072 3213
+Q 3675 2153 3769 856
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-51fd" d="M 5844 3156
+L 3669 3156
+L 3653 2919
+L 5184 2919
+L 5184 525
+L 1863 525
+L 1863 2919
+L 3144 2919
+L 3156 3156
+L 641 3156
+L 641 3622
+L 3206 3622
+L 3231 3884
+L 934 3884
+L 934 5203
+L 5522 5203
+L 5522 3884
+L 3744 3884
+L 3719 3622
+L 5844 3622
+L 5844 3156
+z
+M 5038 4353
+L 5038 4738
+L 4166 4738
+L 4166 4353
+L 5038 4353
+z
+M 3681 4353
+L 3681 4738
+L 2784 4738
+L 2784 4353
+L 3681 4353
+z
+M 2297 4353
+L 2297 4738
+L 1422 4738
+L 1422 4353
+L 2297 4353
+z
+M 4697 2228
+L 4697 2478
+L 2363 2478
+L 2363 2228
+L 4697 2228
+z
+M 4697 1588
+L 4697 1838
+L 2363 1838
+L 2363 1588
+L 4697 1588
+z
+M 4697 928
+L 4697 1178
+L 2363 1178
+L 2363 928
+L 4697 928
+z
+M 6047 -191
+L 1178 -191
+L 1178 -469
+L 691 -469
+L 691 2713
+L 1178 2713
+L 1178 275
+L 6047 275
+L 6047 -191
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-209c" d="M 5900 4434
+L 3834 4434
+Q 3700 4209 3425 3816
+L 3425 -416
+L 2900 -416
+L 2900 3194
+Q 2281 2363 775 1528
+L 453 1947
+Q 1431 2419 2047 2975
+Q 2663 3531 3219 4434
+L 550 4434
+L 550 4922
+L 5900 4922
+L 5900 4434
+z
+M 5941 1838
+L 5550 1503
+Q 4619 2634 3597 3078
+L 3938 3419
+Q 4969 2953 5941 1838
+z
+" transform="scale(0.015625)"/>
+      <path id="ArialUnicodeMS-269b" d="M 5644 441
+Q 5644 13 5467 -157
+Q 5291 -328 4663 -328
+Q 4519 -328 4347 -319
+L 4172 206
+Q 4822 206 4981 250
+Q 5141 294 5141 544
+L 5141 4569
+L 1259 4569
+L 1259 -481
+L 756 -481
+L 756 5038
+L 5644 5038
+L 5644 441
+z
+M 4941 3406
+L 1569 3406
+L 1569 3872
+L 4941 3872
+L 4941 3406
+z
+M 4422 781
+L 1984 781
+L 1984 2700
+L 4422 2700
+L 4422 781
+z
+M 3938 1247
+L 3938 2234
+L 2472 2234
+L 2472 1247
+L 3938 1247
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#ArialUnicodeMS-3848"/>
+     <use xlink:href="#ArialUnicodeMS-307d" transform="translate(100 0)"/>
+     <use xlink:href="#ArialUnicodeMS-638c" transform="translate(200 0)"/>
+     <use xlink:href="#ArialUnicodeMS-20c9" transform="translate(300 0)"/>
+     <use xlink:href="#ArialUnicodeMS-17" transform="translate(400 0)"/>
+     <use xlink:href="#ArialUnicodeMS-19e8" transform="translate(455.609375 0)"/>
+     <use xlink:href="#ArialUnicodeMS-5ec0" transform="translate(555.609375 0)"/>
+     <use xlink:href="#ArialUnicodeMS-2f7f" transform="translate(655.609375 0)"/>
+     <use xlink:href="#ArialUnicodeMS-21dc" transform="translate(755.609375 0)"/>
+     <use xlink:href="#ArialUnicodeMS-51fd" transform="translate(855.609375 0)"/>
+     <use xlink:href="#ArialUnicodeMS-209c" transform="translate(955.609375 0)"/>
+     <use xlink:href="#ArialUnicodeMS-269b" transform="translate(1055.609375 0)"/>
+    </g>
+   </g>
+   <g id="legend_3">
+    <g id="line2d_76">
+     <path d="M 187.414565 709.961367
+L 203.414565 709.961367
+L 219.414565 709.961367
+" style="fill: none; stroke: #4058a4; stroke-width: 2.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_46">
+     <!-- a = 0.5 -->
+     <g transform="translate(232.214565 715.561367) scale(0.16 -0.16)">
+      <use xlink:href="#ArialUnicodeMS-44"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(55.609375 0)"/>
+      <use xlink:href="#ArialUnicodeMS-20" transform="translate(83.390625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(141.796875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-13" transform="translate(169.578125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-11" transform="translate(225.1875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-18" transform="translate(252.96875 0)"/>
+     </g>
+    </g>
+    <g id="line2d_77">
+     <path d="M 187.414565 732.96918
+L 203.414565 732.96918
+L 219.414565 732.96918
+" style="fill: none; stroke: #b4433d; stroke-width: 2.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_47">
+     <!-- a = -0.5 -->
+     <g transform="translate(232.214565 738.56918) scale(0.16 -0.16)">
+      <use xlink:href="#ArialUnicodeMS-44"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(55.609375 0)"/>
+      <use xlink:href="#ArialUnicodeMS-20" transform="translate(83.390625 0)"/>
+      <use xlink:href="#ArialUnicodeMS-3" transform="translate(141.796875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-10" transform="translate(169.578125 0)"/>
+      <use xlink:href="#ArialUnicodeMS-13" transform="translate(202.875 0)"/>
+      <use xlink:href="#ArialUnicodeMS-11" transform="translate(258.484375 0)"/>
+      <use xlink:href="#ArialUnicodeMS-18" transform="translate(286.265625 0)"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfb9901f7fe">
+   <rect x="68.039609" y="31.583625" width="338.249911" height="251.140379"/>
+  </clipPath>
+  <clipPath id="p2d690c296e">
+   <rect x="68.039609" y="360.47459" width="338.249911" height="251.140379"/>
+  </clipPath>
+  <clipPath id="p5943540a16">
+   <rect x="68.039609" y="689.51293" width="338.249911" height="251.140379"/>
+  </clipPath>
+ </defs>
+</svg>
