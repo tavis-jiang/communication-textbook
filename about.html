@@ -1,84 +1,84 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d5e56"><title>教材说明 · 通信原理</title><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="vendor/katex.min.css"><link rel="stylesheet" href="style.css"><script src="settings.js"></script><script defer src="search-index.js"></script><script defer src="app.js"></script></head><body data-page="about" data-kind="reference"><a class="skip-link" href="#main">跳到正文</a><div class="reading-progress" aria-hidden="true"></div><aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∿</span><span>通信原理<small>自学教材 · EST3306</small></span></a><button class="search-trigger" type="button"><span>搜索教材</span><kbd>/</kbd></button><nav aria-label="教材目录"><a class="nav-home " href="index.html">阅读首页</a><p class="nav-caption">教材章节</p><a class="chapter-link "  href="01.html"><span class="chapter-number">01</span><span>信息、比特与通信系统</span></a><a class="chapter-link "  href="02.html"><span class="chapter-number">02</span><span>波形、频率与数学工具</span></a><a class="chapter-link "  href="03.html"><span class="chapter-number">03</span><span>随机信号与噪声</span></a><a class="chapter-link "  href="04.html"><span class="chapter-number">04</span><span>模拟调制与解调</span></a><a class="chapter-link "  href="05.html"><span class="chapter-number">05</span><span>采样、量化与数字编码</span></a><a class="chapter-link "  href="06.html"><span class="chapter-number">06</span><span>基带码型与功率谱</span></a><a class="chapter-link "  href="07.html"><span class="chapter-number">07</span><span>码间干扰与均衡</span></a><a class="chapter-link "  href="08.html"><span class="chapter-number">08</span><span>匹配滤波与相关接收</span></a><a class="chapter-link "  href="09.html"><span class="chapter-number">09</span><span>最佳判决与误码率</span></a><a class="chapter-link "  href="10.html"><span class="chapter-number">10</span><span>数字调制、星座与同步</span></a><a class="chapter-link "  href="11.html"><span class="chapter-number">11</span><span>信息论与差错控制编码</span></a><a class="chapter-link "  href="12.html"><span class="chapter-number">12</span><span>期末综合训练</span></a><a class="chapter-link "  href="A.html"><span class="chapter-number">A</span><span>实验理论与可复现仿真</span></a><p class="nav-caption">随时查阅</p><a class="utility " href="midterm.html">期中题型与复习重点</a><a class="utility " href="formulas.html">符号与公式</a><a class="utility " href="sources.html">考点与资料</a><a class="utility current" href="about.html">教材说明</a></nav><p class="sidebar-note">重编进行中 · 2026.11.30<br>逐步讲解 · 独立解析</p></aside><button class="nav-scrim" aria-label="关闭目录" hidden></button><div class="page"><header class="toolbar"><button id="menu-toggle" class="button mobile-menu" aria-label="展开教材目录" aria-expanded="false" aria-controls="sidebar">☰ 目录</button><a class="breadcrumb" href="index.html">通信原理<span>/</span>参考资料</a><div class="reader-controls"><button class="button" id="font-toggle" aria-label="调整字号">字号</button><button class="button" id="theme-toggle" aria-label="切换深色模式">深色</button><button class="button" id="search-top" aria-label="搜索教材">搜索</button></div></header><div class="reading-layout "><main id="main" tabindex="-1"><article class="prose"><h1 id="section-1">通信原理：从零基础到期末综合题</h1>
 <p>EST3306-02 · 刘静 · 2026–2027秋。资料范围核对至2026-11-27。</p>
-<p><strong>2026-11-30：全书正在重新编纂，旧稿“已完成”的结论撤回。</strong> 用户反馈原稿难以独立学会；旧有题目、来源核对与技术验证保留，但不能据此证明讲解充分。当前先改写<a href="02.html#unit-02-6">2.6卷积</a>：从响应叠加开始，逐步说明两个时间变量、移动矩形、分段积分，并配过程图及4道起步题。第1章1.3/1.4/1.8亦补入逐步数据与计数表及2道起步题，1.10增加候选消息计数入口。本批继续改写2.2–2.5的正弦、复数、微积分与功率主线，以及2.7的级数到矩形频谱过程；新增3幅过程图、12道起步题及解析。2.7后半与后续单元仍待继续重编。其余章节继续按先修解释、推导步骤、完整例题与练习跨度审查重编；没有新的学生掌握结论。</p>
-<p>旧稿保留452道编号练习、45道本班作业精讲及原卷分析；新增4道卷积起步题、2道第1章起步题及12道数学先修起步题单独编号。下面的旧稿记录只说明原内容与原检查，不代表本次重编已经完成。</p>
+<p><strong>2026-12-01：全书仍在按近零基础标准重新编纂，旧稿“已完成”的总声明已撤回。</strong> 本次改写从概念动机、先修符号、完整推导和具体例子进入，再配过程图、渐进练习与独立解析。第01–04章的下表所列内容已分批重写；当前第05章已推进到<a href="05.html#unit-05-1">5.1数字化三步</a>与<a href="05.html#unit-05-2">5.2采样、混叠和重建</a>，下一步为5.3带通采样。</p>
+<p>下表记录<strong>实际编写范围</strong>。具体数学检查和网页运行检查不等于学生已能独立学会；目前尚未取得新版学生理解或独立作答反馈。原有题号、正确内容、来源与历史核验记录保留，未重编章节的旧稿仍可查阅，但不能把它们的存在当成本轮重编完成。各章新增起步题另编号，原题与解析回链保留。</p>
 <p><a href="https://tavis-jiang.github.io/communication-textbook/" target="_blank" rel="noopener noreferrer">在线阅读</a> · <a href="12.html#original-mock">原创模拟卷</a> · <a href="answers-12.html#a12-13">独立解析</a> · <a href="midterm.html">期中题型补充</a></p>
-<p><a href="source-note.html">制作进度</a> · <a href="formulas.html">符号与公式</a> · <a href="sources.html">考点与资料</a> · <a href="source-note.html">核验记录</a> · <a href="source-note.html">本轮全书终检</a> · <a href="limits.html">具体资料限制</a></p>
+<p><a href="source-note.html">制作进度</a> · <a href="formulas.html">符号与公式</a> · <a href="sources.html">考点与资料</a> · <a href="source-note.html">核验记录</a> · <a href="source-note.html">历史全书技术检查</a> · <a href="limits.html">具体资料限制</a></p>
 <p>追溯入口：<a href="coverage.html">知识单元</a> · <a href="slides-coverage.html">课件逐页归属</a> · <a href="exam-coverage.html">原卷小题</a>。本班作业：<a href="homework-01.html">第1次</a>、<a href="homework-02.html">第2次</a>、<a href="homework-03.html">第3次</a>、<a href="homework-04.html">第4次</a>、<a href="homework-05.html">第5次十题</a>、<a href="homework-06.html">第6次</a>、<a href="homework-07.html">第7次</a>。</p>
-<h2 id="section-2">目录与旧稿记录（本次重编状态见上文）</h2>
+<h2 id="section-2">目录与本次重编范围</h2>
 <div class="table-scroll" role="region" aria-label="可横向滚动的数据表" tabindex="0"><table>
 <thead>
 <tr>
 <th>章</th>
-<th>内容</th>
-<th>状态</th>
+<th>正文与独立解析</th>
+<th>当前编写范围（学习效果待反馈）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>01</td>
 <td><a href="01.html">信息、比特与通信系统</a> · <a href="answers-01.html">解析</a></td>
-<td>本轮正文及22题复核；容量严证已在11.14闭环</td>
+<td>1.2–1.14主要讲解、22道旧题与4道本班正式作业已分批重编；1.1阅读路线已更新</td>
 </tr>
 <tr>
 <td>02</td>
 <td><a href="02.html">波形、频率与数学工具</a> · <a href="answers-02.html">解析</a></td>
-<td>28题；一般Remez设计、I型最短长度与独立下界已补齐</td>
+<td>2.1–2.14及28道旧题已分批重编，含卷积、频谱、复包络、滤波与FIR设计的过程图和新练习</td>
 </tr>
 <tr>
 <td>03</td>
 <td><a href="03.html">随机信号与噪声</a> · <a href="answers-03.html">解析</a></td>
-<td>本轮扩写、32题、9道真实作业及117项专项通过；原卷I-4闭环</td>
+<td>3.1–3.11、3.12选题路线、32道旧题与9道本班正式作业已分批重编</td>
 </tr>
 <tr>
 <td>04</td>
 <td><a href="04.html">模拟调制与解调</a> · <a href="answers-04.html">解析</a></td>
-<td>本轮扩写、34题、8道真实作业及164项专项通过；本地页面验收通过</td>
+<td>4.1–4.13与配套旧题已分批重编；8道正式作业及16道变式独立解析、先修导航已补齐</td>
 </tr>
 <tr>
 <td>05</td>
 <td><a href="05.html">采样、量化与数字编码</a> · <a href="answers-05.html">解析</a></td>
-<td>本轮扩写36题、8道真实作业、5道原卷题与332项专项通过</td>
+<td>5.1–5.2已重编，配6图、8新题及旧01/13/14/15分步解析；5.3起、其余旧题、本班作业与原卷串联仍待本轮重编</td>
 </tr>
 <tr>
 <td>06</td>
 <td><a href="06.html">基带码型与功率谱</a> · <a href="answers-06.html">解析</a></td>
-<td>本轮32题、3道真实作业与2道原卷题；198项专项通过</td>
+<td>旧稿可查；尚待本轮逐节重编</td>
 </tr>
 <tr>
 <td>07</td>
 <td><a href="07.html">码间干扰与均衡</a> · <a href="answers-07.html">解析</a></td>
-<td>本轮40题、7道真实作业、3道原卷分析与202专项；I-3评分口径未取得</td>
+<td>旧稿可查；尚待本轮逐节重编</td>
 </tr>
 <tr>
 <td>08</td>
 <td><a href="08.html">匹配滤波与相关接收</a> · <a href="answers-08.html">解析</a></td>
-<td>本轮36题、3道本班作业、原卷VII三问与282项专项通过</td>
+<td>旧稿可查；尚待本轮逐节重编</td>
 </tr>
 <tr>
 <td>09</td>
 <td><a href="09.html">最佳判决与误码率</a> · <a href="answers-09.html">解析</a></td>
-<td>本轮40题、3道真实作业、原卷I-6及382项专项通过</td>
+<td>旧稿可查；尚待本轮逐节重编</td>
 </tr>
 <tr>
 <td>10</td>
 <td><a href="10.html">数字调制、星座与同步</a> · <a href="answers-10.html">解析</a></td>
-<td>本轮50题、18单元、11问原卷分析与1293项专项通过；评分/接口缺口明列</td>
+<td>旧稿可查；尚待本轮逐节重编</td>
 </tr>
 <tr>
 <td>11</td>
 <td><a href="11.html">信息论与差错控制编码</a> · <a href="answers-11.html">解析</a></td>
-<td>本轮60题、21单元、61例与1890项专项通过；原卷最后4问闭环</td>
+<td>旧稿可查；尚待本轮逐节重编</td>
 </tr>
 <tr>
 <td>12</td>
 <td><a href="12.html">期末综合训练</a> · <a href="answers-12.html">解析</a></td>
-<td>20例、24题；100分迁移卷及全原创100分模拟卷</td>
+<td>旧稿与原创模拟卷可查；尚待本轮按前章先修重新衔接</td>
 </tr>
 <tr>
 <td>A</td>
 <td><a href="A.html">实验理论与仿真</a> · <a href="answers-A.html">解析</a></td>
-<td>22例、18题；真实波形接收、频谱、统计与OFDM拓展演示</td>
+<td>旧理论与演示可查；尚待本轮重编，不代表学生实验结果</td>
 </tr>
 </tbody>
 </table></div>
@@ -90,4 +90,4 @@
 <p>核心PPT七份共629页提取文字已实际读取，关键公式/图/原题另回看原页；848项材料记录保留逐页阅读状态，不把提取成功当作全图已看。中文指定教材印刷1–314、英文印刷1–768的课程对应内容已读；这不是宣称两份PDF所有页均已读完。后续ch8–10专门PPT、原卷官方评分、实验4/5专门指导未取得。上述主题已按指定书编写，新增教师材料出现后需核对具体取舍。</p>
 <p>实验指导、LabVIEW原软件教程和教材原件只保留本地。A.9起补数学到数组/状态的实现方法，未替学生完成VI操作、课程验收、实验报告或作业提交。原卷I-3/I-8/III-2/III-3的评分或接口条件限制详见原卷对应表。</p>
 <p>主交付为支持LaTeX的Markdown、自编SVG和公开HTML；打印PDF/DOCX未纳入此次范围。公开站仅含自编内容，原始教材、PPT、试卷照片和教师讲评原件不公开。实际数值、题答/链接、公式与网页记录见核验文件；计数用于追踪，不代替推导或教学充分性审查。</p>
-</article><footer class="page-footer">通信原理自学教材 · EST3306-02 · 刘静<br>先跟随推导，再独立作答；练习解析按题号单独查阅。<a href="sources.html">查看资料依据</a></footer></main><aside class="toc" aria-label="本页目录"><p>本页目录</p><nav><a href="#section-2">目录与旧稿记录（本次重编状态见上文）</a><a href="#section-3">阅读路线</a><a href="#section-4">已确认范围与具体限制</a></nav><a class="back-top" href="#main">回到顶部 ↑</a></aside></div></div><dialog id="search-dialog" aria-labelledby="search-title"><div class="search-heading"><h2 id="search-title">搜索全书</h2><button class="button" id="search-close" aria-label="关闭搜索">关闭 · Esc</button></div><label class="sr-only" for="search-input">输入关键词或题号</label><input id="search-input" type="search" autocomplete="off" placeholder="试试：匹配滤波、HDB3、08-03"><p id="search-status" aria-live="polite">搜索正文、例题和独立解析。</p><div id="search-results"></div></dialog></body></html>
+</article><footer class="page-footer">通信原理自学教材 · EST3306-02 · 刘静<br>先跟随推导，再独立作答；练习解析按题号单独查阅。<a href="sources.html">查看资料依据</a></footer></main><aside class="toc" aria-label="本页目录"><p>本页目录</p><nav><a href="#section-2">目录与本次重编范围</a><a href="#section-3">阅读路线</a><a href="#section-4">已确认范围与具体限制</a></nav><a class="back-top" href="#main">回到顶部 ↑</a></aside></div></div><dialog id="search-dialog" aria-labelledby="search-title"><div class="search-heading"><h2 id="search-title">搜索全书</h2><button class="button" id="search-close" aria-label="关闭搜索">关闭 · Esc</button></div><label class="sr-only" for="search-input">输入关键词或题号</label><input id="search-input" type="search" autocomplete="off" placeholder="试试：匹配滤波、HDB3、08-03"><p id="search-status" aria-live="polite">搜索正文、例题和独立解析。</p><div id="search-results"></div></dialog></body></html>
