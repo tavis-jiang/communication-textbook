@@ -183,3 +183,16 @@ body main h2{font-weight:600;line-height:1.35}
 body main p a:not(.button){color:var(--fg);text-decoration-color:var(--accent)}
 body main pre{border-radius:.75rem}
 @media(max-width:760px){body main h1{font-size:1.5rem;line-height:1.333333}}
+
+/* Keep answers directly below each prompt. Native details work with scripts off. */
+.paired-answer {
+  margin: .7rem 0 1.15rem;
+  padding: 0 .7rem;
+  min-width: 0;
+}
+.paired-answer > summary { padding-block: .42rem; min-height: 2.1rem; }
+.paired-answer[open] > summary { border-bottom: 1px solid var(--line); }
+.paired-answer-body { padding-block: .35rem; min-width: 0; overflow-wrap: anywhere; }
+.paired-answer-body .katex-display, .paired-answer-body pre { overflow-x: auto; }
+.paired-answer-body img { max-width: 100%; height: auto; }
+.paired-answer-guide { margin: 1.2rem 0; }
