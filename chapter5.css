@@ -35,3 +35,22 @@ main .quick{gap:6px 1.05em}
 #drawing img{min-width:800px}
 }
 @media print{.topic-nav{display:none}main .scrolltable table{max-width:100%}}
+
+/* Reading rhythm for the worked derivations */
+main h4,main h5{color:var(--fg);line-height:1.65;scroll-margin-top:86px}
+main h4{margin:1.8em 0 .6em;font-size:1.09em;font-weight:650}
+main h5{margin:1.4em 0 .5em;font-size:1em;font-weight:650}
+main h3+h4,main h4+h5{margin-top:1em}
+main h4:target,main h5:target{color:var(--ch-em);text-decoration:underline;text-underline-offset:5px}
+main blockquote{border-left:3px solid var(--accent);color:var(--ch-em);margin:1.35em 0;padding:.2em 1.15em;background:var(--ch-soft)}
+main blockquote p{margin:.55em 0}
+main .katex-display{margin:.85em 0;padding:.8em .9em}
+main .katex-display + .katex-display{margin-top:-.85em;padding-top:.35em}
+main .scrolltable table{width:100%}
+main .scrolltable table:not(:has(th:nth-child(7))) td{min-width:4em}
+main :is(h4,h5,li) .katex{font-size:1.05em}
+main>ul,main>ol{padding-inline-start:1.55em}
+main>ul li,main>ol li{margin-block:.28em}
+main .quick{line-height:1.8}
+.contents a:not(.sub){background:var(--ch-soft);color:var(--ch-em);margin-block:.5em}
+@media(max-width:660px){main :is(h4,h5){font-size:1em} main .scrolltable table:has(th:nth-child(7)) :is(th,td){min-width:2.25em} main .katex-display{padding:.75em .6em} main .quick{gap:.4em 1em} main .katex-display>.katex{min-width:100%}}
