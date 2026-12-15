@@ -170,3 +170,16 @@ body:not(.reader-ready) .reader-actions { display: none; }
     vertical-align: middle;
   }
 }
+
+/* Article appearance calibrated to the published Island blog. */
+body{background-image:linear-gradient(to bottom,color-mix(in srgb,var(--accent) 25%,transparent),transparent);background-size:100% 100vh;background-size:100% 100svh;background-repeat:no-repeat;line-height:1.72}
+body .reader-header{max-width:65rem;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);box-shadow:none}
+.layout{max-width:75rem}
+body main{width:100%;max-width:47.5rem;margin-inline:auto}
+body main :is(p,li,blockquote,td,figcaption){color:var(--muted)}
+body main :is(h1,h2,h3,th,strong){color:var(--fg)}
+body main h1{font-size:1.875rem;line-height:1.2;font-weight:500;letter-spacing:-.025em}
+body main h2{font-weight:600;line-height:1.35}
+body main p a:not(.button){color:var(--fg);text-decoration-color:var(--accent)}
+body main pre{border-radius:.75rem}
+@media(max-width:760px){body main h1{font-size:1.5rem;line-height:1.333333}}
