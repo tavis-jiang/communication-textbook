@@ -2625,6 +2625,8 @@ QPSK每符号2位，\$R_s=17\$\$20=(1+\\alpha)17\$\$\\alpha=3/17\\approx0.17647\
 ## 考试原题 · 2022---2023 B卷
 
 两份扫描为同一套卷，不计作两次考频。保留完整题面、图与逐问解析：[打开考试原题与解析](exam.html)。一（判断）、二（简答画图）、三（部分响应及16QAM）、五（线性码）、六（8PSK与8QAM）、七（MF与最佳接收）对应本次5---10章；第四题PCM/DM仍留在原卷，属于前章，不改写为本次新增范围。解析是独立推导，非官方评分答案。
+
+[原卷 I-01](exam.html#exam-B22-I-01)　[原卷 I-04](exam.html#exam-B22-I-04)　[原卷 I-09](exam.html#exam-B22-I-09)　[原卷 II-03](exam.html#exam-B22-II-03)　[原卷 I-03](exam.html#exam-B22-I-03)　[原卷 II-04](exam.html#exam-B22-II-04)　[原卷 III-01](exam.html#exam-B22-III-01)　[原卷 VII-01](exam.html#exam-B22-VII-01)　[原卷 VII-02](exam.html#exam-B22-VII-02)　[原卷 VII-03](exam.html#exam-B22-VII-03)　[原卷 I-06](exam.html#exam-B22-I-06)　[原卷 I-05](exam.html#exam-B22-I-05)　[原卷 I-08](exam.html#exam-B22-I-08)　[原卷 I-10](exam.html#exam-B22-I-10)　[原卷 II-05](exam.html#exam-B22-II-05)　[原卷 II-06](exam.html#exam-B22-II-06)　[原卷 III-02](exam.html#exam-B22-III-02)　[原卷 III-03](exam.html#exam-B22-III-03)　[原卷 VI-01](exam.html#exam-B22-VI-01)　[原卷 VI-02](exam.html#exam-B22-VI-02)　[原卷 VI-03](exam.html#exam-B22-VI-03)　[原卷 VI-04](exam.html#exam-B22-VI-04)　[原卷 I-07](exam.html#exam-B22-I-07)　[原卷 V-01](exam.html#exam-B22-V-01)　[原卷 V-02](exam.html#exam-B22-V-02)　[原卷 V-03](exam.html#exam-B22-V-03)　
 :::
 
 ::: {#mock .section}
